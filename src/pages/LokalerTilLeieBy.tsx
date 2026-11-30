@@ -18,6 +18,8 @@ import { getFraunces } from "@/lib/fonts";
 import PilotInvitationSection from "@/components/PilotInvitationSection";
 import NotFound from "./NotFound";
 import { BYER, GUIDANCE } from "@/content/lokalerByer";
+import { OSLO_CTR_H1 } from "@/content/lokalerByerOsloCtr";
+import { LokalerTilLeieByOsloEnriched } from "@/pages/LokalerTilLeieByOsloEnriched";
 
 const UPDATED = "23. juli 2026";
 
@@ -28,6 +30,10 @@ const LokalerTilLeieBy = () => {
 
   const faq = data.faq.map((f) => ({ question: f.question, answer: f.answer }));
   const url = `https://digilist.no/lokaler-til-leie/${data.slug}`;
+  const isOsloEnriched = data.layout === "ctr-enriched";
+  const articleHeadline = isOsloEnriched
+    ? OSLO_CTR_H1
+    : `Lokaler til leie i ${data.name}: finn, sammenlign og book`;
 
   return (
     <div className="min-h-screen bg-background overflow-x-hidden">
@@ -48,8 +54,10 @@ const LokalerTilLeieBy = () => {
           { name: `Lokaler til leie i ${data.name}`, url },
         ]}
         article={{
-          headline: `Lokaler til leie i ${data.name}: finn, sammenlign og book`,
-          description: `Praktisk guide til å leie lokaler i ${data.name}: bydeler og venue-landskap, kapasitet, pris, når du bør booke, og hvordan du booker på nett.`,
+          headline: articleHeadline,
+          description: isOsloEnriched
+            ? data.description
+            : `Praktisk guide til å leie lokaler i ${data.name}: bydeler og venue-landskap, kapasitet, pris, når du bør booke, og hvordan du booker på nett.`,
           datePublished: "2026-07-23",
           dateModified: "2026-07-23",
           author: "Ibrahim Rahmani",
@@ -62,6 +70,10 @@ const LokalerTilLeieBy = () => {
       <Navbar />
 
       <main id="main">
+        {isOsloEnriched ? (
+          <LokalerTilLeieByOsloEnriched />
+        ) : (
+        <>
         <section className="pt-28 lg:pt-32 pb-16 lg:pb-24 bg-paper">
           <div className="container mx-auto md:px-8 lg:px-12">
             <SectionRule label={`LOKALER TIL LEIE · ${data.name.toUpperCase()}`} />
@@ -301,6 +313,8 @@ const LokalerTilLeieBy = () => {
 
         {/* Pricing summary block */}
         <PricingSummaryBlock />
+        </>
+        )}
       </main>
 
       <Footer />

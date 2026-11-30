@@ -5,6 +5,35 @@ import { BYER } from "@/content/lokalerByer";
 // for longer city names. Google truncates title tags past ~60 chars and
 // meta descriptions past ~160 chars, so Fredrikstad (and any other city
 // that overruns the default template) needs an explicit shorter override.
+describe("lokaler-til-leie/oslo CTR enrich meta", () => {
+  const oslo = BYER.oslo;
+
+  it("uses the Oslo CTR title override", () => {
+    expect(oslo.title).toBe(
+      "Lokaler til leie i Oslo: private og kommunale | Digilist",
+    );
+    expect(oslo.title!.length).toBeLessThanOrEqual(60);
+  });
+
+  it("uses the Oslo CTR meta description within limits", () => {
+    expect(oslo.description).toContain("bookbart på Digilist");
+    expect(oslo.description!.length).toBeLessThanOrEqual(165);
+    expect(oslo.description).not.toMatch(/sanntid|book direkte/i);
+  });
+
+  it("exposes eight FAQ entries for FAQPage", () => {
+    expect(oslo.faq).toHaveLength(8);
+  });
+
+  it("marks the ctr-enriched layout for Oslo only", () => {
+    expect(oslo.layout).toBe("ctr-enriched");
+    for (const [slug, data] of Object.entries(BYER)) {
+      if (slug === "oslo") continue;
+      expect(data.layout).toBeUndefined();
+    }
+  });
+});
+
 describe("lokaler-til-leie/fredrikstad SEO title and description", () => {
   const fredrikstad = BYER.fredrikstad;
 

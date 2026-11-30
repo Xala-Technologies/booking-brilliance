@@ -615,9 +615,9 @@ const ROUTES = [
   },
   {
     route: "/lokaler-til-leie/oslo",
-    title: "Lokaler til leie i Oslo – finn og book | Digilist",
+    title: "Lokaler til leie i Oslo: private og kommunale | Digilist",
     description:
-      "Lokaler til leie i Oslo: se ledige private og kommunale selskapslokaler, møterom, kulturhus og haller i sanntid. Sammenlign pris og book direkte.",
+      "Finn lokaler til leie i Oslo, private og kommunale. Se oppføringer og kapasitet, og book med Vipps bare der utleier har gjort lokalet bookbart på Digilist.",
     ogType: "article",
     breadcrumbs: [
       { name: "Hjem", url: `${BASE_URL}/` },
@@ -625,10 +625,14 @@ const ROUTES = [
       { name: "Oslo", url: `${BASE_URL}/lokaler-til-leie/oslo` },
     ],
     faq: [
-      { q: "Hvor finner jeg lokaler til leie i Oslo?", a: "Du finner lokaler til leie i Oslo ved å søke på Digilist, der både private festlokaler, møterom og kulturhus og kommunale lokaler i Oslo kommune ligger samlet med ledige tider i sanntid. Du filtrerer på lokaltype, bydel og fasiliteter og booker direkte." },
-      { q: "Hvor tidlig bør jeg booke lokale i Oslo?", a: "I Oslo er etterspørselen høy, og populære selskaps- og festlokaler bookes ofte 6–12 måneder i forveien, særlig for lørdager i høysesongen. Møterom og mindre lokaler kan bookes med kortere varsel. Sanntidskalenderen viser med én gang om datoen din er ledig." },
-      { q: "Kan jeg leie kommunale lokaler i Oslo til privat fest?", a: "Ja. Mange grendehus, bydelshus og kulturhus i Oslo leies ut til private arrangementer som bryllup, konfirmasjon og bursdag. På Digilist ligger både private og kommunale lokaler i samme oversikt." },
-      { q: "Hva koster det å leie lokale i Oslo?", a: "Prisen varierer med lokaltype, kapasitet, bydel, ukedag og sesong. Grendehus og bydelshus ligger ofte lavere enn sentrale selskaps- og restaurantlokaler. Se alltid prisen på det enkelte lokalet før du booker." },
+      { q: "Hvor finner jeg lokaler til leie i Oslo?", a: "På denne siden. Filtrer på type og kapasitet, og les det enkelte kortet. Digilist viser Oslo-oppføringer uten å love et bestemt antall lokaler." },
+      { q: "Hva er forskjellen på kommunale og private lokaler i Oslo?", a: "Private lokaler setter egne regler og priser. Kommunale lokaler følger kommunens regler og trenger ofte forespørsel eller godkjenning. Digilist kan vise begge, men bookingstatusen avhenger av om lokalet er hentet og gjort bookbart." },
+      { q: "Kan jeg leie festlokale eller selskapslokale i Oslo her?", a: "Ja, som lokaltyper på Digilist. Bruk filtrene for festlokale og selskapslokale. Det betyr ikke at et bestemt Oslo-festlokale er Vipps-klart før utleier har gjort det bookbart." },
+      { q: "Finnes det ledige lokaler i Oslo akkurat nå?", a: "Ledighet vises når lokalet er hentet og kalenderen er åpen. Uhentede kort er synlige som oppføringer, men ikke Vipps-bookbare. Digilist lover ikke et levende tall for ledige eller opptatte lokaler for hele Oslo." },
+      { q: "Hva koster Digilist for den som leier ut i Oslo?", a: "Digilist er et abonnement, ikke en provisjon. Publiserte private planer er Small 490 kr/mnd for ett lokale, Medium 790 kr/mnd for to til tre lokaler, og Large 1 290 kr/mnd for fire eller flere. Kommune: kontakt oss." },
+      { q: "Hvordan blir et Oslo-lokale bookbart med Vipps?", a: "Utleier henter oppføringen, fullfører lokalprofilen og kalenderen, og kan deretter åpne Vipps- og kortbooking. Til lokalet er hentet, er kortet bare en oppføring." },
+      { q: "Hva koster det å leie møterom i Oslo?", a: "Digilist publiserer ikke én felles dagspris for møterom i Oslo. Prisen står på det enkelte lokalet." },
+      { q: "Finnes det billigere lokaler utenfor sentrum?", a: "Se gjerne på bydeler utenfor sentrum og på kommunale lokaler. Prisen står på det enkelte lokalet, så sammenlign pris, kapasitet og bookingstatus på kortene." },
     ],
   },
   {

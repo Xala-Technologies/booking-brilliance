@@ -1,3 +1,5 @@
+import { OSLO_CTR_FAQ } from "./lokalerByerOsloCtr";
+
 // Data for the geo landing pages under /lokaler-til-leie/:by.
 // Each city carries real, substantive local context — the venue landscape, the
 // districts, planning guidance and a worked example — so the page is genuinely
@@ -19,6 +21,8 @@ export interface ByData {
   title?: string;
   /** Override the default templated meta description. Use when the templated description exceeds ~160 chars for this city name. */
   description?: string;
+  /** Oslo CTR layout uses a dedicated page body instead of the default city template. */
+  layout?: "ctr-enriched";
   intro: string;
   landscape: string;
   types: { label: string; to: string }[];
@@ -53,6 +57,10 @@ export const BYER: Record<string, ByData> = {
     name: "Oslo",
     inName: "i Oslo",
     region: "Oslo",
+    layout: "ctr-enriched",
+    title: "Lokaler til leie i Oslo: private og kommunale | Digilist",
+    description:
+      "Finn lokaler til leie i Oslo, private og kommunale. Se oppføringer og kapasitet, og book med Vipps bare der utleier har gjort lokalet bookbart på Digilist.",
     intro:
       "Oslo har det største og mest varierte markedet for lokaler til leie i Norge – fra selskapslokaler og festlokaler til møterom, konferanselokaler, kulturhus og idrettshaller. På Digilist ser du ledige tider i sanntid og booker direkte, i stedet for å ringe rundt til lokaler på tvers av bydelene.",
     landscape:
@@ -75,28 +83,7 @@ export const BYER: Record<string, ByData> = {
       title: "Eksempel: bryllup for 90 i Oslo",
       body: "Skal du arrangere bryllup for 90 gjester en lørdag i juni, bør du starte søket 9–12 måneder før. Filtrer på kapasitet fra 90, kjøkken og universell utforming, sammenlign selskapslokaler i sentrum mot rimeligere bydelshus lenger ut, og sjekk sanntidskalenderen for de aktuelle lørdagene før du bekrefter.",
     },
-    faq: [
-      {
-        question: "Hvor finner jeg lokaler til leie i Oslo?",
-        answer:
-          "Du finner lokaler til leie i Oslo ved å søke på Digilist, der både private festlokaler, møterom og kulturhus og kommunale lokaler i Oslo kommune ligger samlet med ledige tider i sanntid. Du filtrerer på lokaltype, bydel og fasiliteter og booker den datoen du trenger direkte.",
-      },
-      {
-        question: "Hvor tidlig bør jeg booke lokale i Oslo?",
-        answer:
-          "I Oslo er etterspørselen høy, og populære selskaps- og festlokaler til store arrangementer bookes ofte 6–12 måneder i forveien, særlig for lørdager i høysesongen. Møterom og mindre lokaler kan gjerne bookes med noen dagers eller ukers varsel. Med sanntidskalenderen ser du med én gang om datoen din er ledig.",
-      },
-      {
-        question: "Kan jeg leie kommunale lokaler i Oslo til privat fest?",
-        answer:
-          "Ja. Mange grendehus, bydelshus og kulturhus i Oslo leies ut til private arrangementer som bryllup, konfirmasjon og bursdag. På Digilist ligger både private og kommunale lokaler i samme oversikt, slik at du kan sammenligne dem på ett sted.",
-      },
-      {
-        question: "Hva koster det å leie lokale i Oslo?",
-        answer:
-          "Prisen varierer med lokaltype, kapasitet, bydel, ukedag og sesong. Grendehus og bydelshus ligger ofte lavere enn sentrale selskaps- og restaurantlokaler, og lørdager i høysesong koster mer enn hverdager. Se alltid prisen på det enkelte lokalet på Digilist før du booker.",
-      },
-    ],
+    faq: OSLO_CTR_FAQ,
   },
   bergen: {
     slug: "bergen",
