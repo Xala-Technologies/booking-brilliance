@@ -59,7 +59,7 @@ const LokalerTilLeieBy = () => {
             ? data.description
             : `Praktisk guide til å leie lokaler i ${data.name}: bydeler og venue-landskap, kapasitet, pris, når du bør booke, og hvordan du booker på nett.`,
           datePublished: "2026-07-23",
-          dateModified: "2026-07-23",
+          dateModified: isOsloEnriched ? "2026-11-30" : "2026-07-23",
           author: "Ibrahim Rahmani",
           authorRole: "Grunnlegger, Digilist",
           articleSection: `Lokaler til leie i ${data.name}`,

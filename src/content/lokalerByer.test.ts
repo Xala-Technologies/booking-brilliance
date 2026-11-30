@@ -17,8 +17,16 @@ describe("lokaler-til-leie/oslo CTR enrich meta", () => {
 
   it("uses the Oslo CTR meta description within limits", () => {
     expect(oslo.description).toContain("bookbart på Digilist");
-    expect(oslo.description!.length).toBeLessThanOrEqual(165);
-    expect(oslo.description).not.toMatch(/sanntid|book direkte/i);
+    expect(oslo.description!.length).toBeGreaterThanOrEqual(140);
+    expect(oslo.description!.length).toBeLessThanOrEqual(155);
+    expect(oslo.description).not.toMatch(/sanntid|book.?direkte/i);
+  });
+
+  it("Oslo FAQ copy carries no blanket sanntid or book direkte claims", () => {
+    const faqText = oslo.faq
+      .flatMap((f) => [f.question, f.answer])
+      .join(" ");
+    expect(faqText).not.toMatch(/sanntid|book.?direkte/i);
   });
 
   it("exposes eight FAQ entries for FAQPage", () => {

@@ -14,6 +14,12 @@ import {
 
 const bodyClass = "text-lg text-ink-soft leading-relaxed measure";
 
+const OSLO_PLAN_VENUES: Record<"small" | "medium" | "large", string> = {
+  small: "1 lokale",
+  medium: "2 til 3 lokaler",
+  large: "4 eller flere lokaler",
+};
+
 export function LokalerTilLeieByOsloEnriched() {
   return (
     <>
@@ -80,13 +86,13 @@ export function LokalerTilLeieByOsloEnriched() {
             <p className={bodyClass}>
               Trenger du fest, start i{" "}
               <Link
-                to="/leie/festlokale"
+                to="/leie/selskapslokale"
                 className="text-accent-text hover:underline underline-offset-4 decoration-[0.5px]"
               >
-                festlokale
+                selskapslokale
               </Link>
-              . For møterom og selskapslokale gjelder samme regel: prisen og
-              ledigheten sitter på det enkelte lokalet, ikke som ett felles Oslotall.
+              . For møterom gjelder samme regel: prisen og ledigheten sitter på
+              det enkelte lokalet, ikke som ett felles Oslo-tall.
               En{" "}
               <Link
                 to="/blogg/hva-koster-det-a-leie-selskapslokale-eller-moterom"
@@ -114,7 +120,7 @@ export function LokalerTilLeieByOsloEnriched() {
             <p className={bodyClass}>
               Når lokalet ikke er hentet, er kortet fortsatt en oppføring du kan se.
               Det er ikke Vipps-bookbart. Send forespørsel der booking ikke er åpen,
-              og anta ikke at hele Oslokatalogen er bookbar i sanntid.
+              og anta ikke at hele Oslo-katalogen er bookbar akkurat nå.
             </p>
           </div>
         </div>
@@ -133,7 +139,7 @@ export function LokalerTilLeieByOsloEnriched() {
             {PRIVATE_PLANS.map((plan) => (
               <li key={plan.id}>
                 {plan.name} {plan.priceKr.toLocaleString("nb-NO")} kr/mnd (
-                {plan.venues.replace(/\.$/, "")})
+                {OSLO_PLAN_VENUES[plan.id]})
               </li>
             ))}
           </ul>
