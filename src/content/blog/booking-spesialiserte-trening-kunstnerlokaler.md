@@ -77,4 +77,4 @@ I Digilist ligger øvingsrom, fotostudioer, kunstner-verksteder og treningsrom i
 
 ## Finn ditt spesialiserte lokale
 
-Uansett om du er musiker, fotograf, kunstner eller treningsinstruktør, er problemet det samme: spesialiserte lokaler er få, etterspurte, og fortsatt for ofte bookbare bare via telefon. Digilist samler øvingsrom, fotostudioer, kunstner-verksteder og treningsrom i én katalog med sanntidskalender, faste ukentlige avtaler og betaling i samme flyt. [Book en demo](https://digilist.no/demo) og se hvordan du finner og booker riktig lokale, uansett hvilket av de fire yrkene du representerer.
+Uansett om du er musiker, fotograf, kunstner eller treningsinstruktør, er problemet det samme: spesialiserte lokaler er få, etterspurte, og fortsatt for ofte bookbare bare via telefon. Digilist samler øvingsrom, fotostudioer, kunstner-verksteder og treningsrom i én katalog med sanntidskalender, faste ukentlige avtaler og betaling i samme flyt. [Book en demo](https://info.digilist.no/demo) og se hvordan du finner og booker riktig lokale, uansett hvilket av de fire yrkene du representerer.

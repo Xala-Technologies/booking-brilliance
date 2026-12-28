@@ -112,4 +112,4 @@ Ikke automatisk. De fleste kommuner ber om fornyelse hver sesong, ofte innen sam
 
 ## Sikre fastplassen digitalt
 
-En sesongtildeling i sanntid gir foreningen forutsigbarhet og saksbehandleren mindre papirarbeid. Vil dere se hvordan fast sal, medlemspris og automatisk varsling ser ut for deres kommune? [Book en demo](https://digilist.no/demo) med Digilist.
+En sesongtildeling i sanntid gir foreningen forutsigbarhet og saksbehandleren mindre papirarbeid. Vil dere se hvordan fast sal, medlemspris og automatisk varsling ser ut for deres kommune? [Book en demo](https://info.digilist.no/demo) med Digilist.

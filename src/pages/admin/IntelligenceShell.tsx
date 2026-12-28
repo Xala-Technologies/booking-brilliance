@@ -462,7 +462,7 @@ export default function IntelligenceShell() {
       <SEO
         title="Digilist Intelligence Center"
         description="Quality, SEO & Compliance Command Center."
-        canonical="https://digilist.no/admin/intelligence"
+        canonical="https://info.digilist.no/admin/intelligence"
         robots="noindex,nofollow"
       />
 
@@ -892,7 +892,7 @@ function Chip({
  * ────────────────────────────────────────────────────────────── */
 
 const ECOSYSTEM_LINKS: Array<{ label: string; href: string }> = [
-  { label: "Hjem", href: "https://digilist.no" },
+  { label: "Hjem", href: "https://info.digilist.no" },
   { label: "Docs", href: "https://docs.digilist.no" },
   { label: "Status", href: "https://status.digilist.no" },
 ];

@@ -752,7 +752,7 @@ const TERMS_NB: LegalDoc = {
         {
           link: {
             before: "Digilist (",
-            href: "https://www.digilist.no",
+            href: "https://info.digilist.no",
             text: "www.digilist.no",
             after: ") er en digital plattform for booking og administrasjon av utleie. Plattformen kan brukes til å finne og booke lokaler og ressurser, og til å administrere utleie som utleier eller kommune. Hver utleier er ansvarlig for sine utleieobjekter, inkludert drift, vedlikehold, tilgjengelighet, priser og egne vilkår.",
           },
@@ -959,7 +959,7 @@ const TERMS_EN: LegalDoc = {
         {
           link: {
             before: "Digilist (",
-            href: "https://www.digilist.no",
+            href: "https://info.digilist.no",
             text: "www.digilist.no",
             after: ") is a digital platform for booking and administering rentals. The platform can be used to find and book venues and resources, and to administer rentals as an operator or public body. Each operator is responsible for its own venues, including running them, maintenance, availability, prices and its own terms.",
           },

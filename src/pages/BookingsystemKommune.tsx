@@ -58,15 +58,15 @@ const BookingsystemKommune = () => {
       <SEO
         title={c.metaTitle}
         description={c.metaDescription}
-        canonical={en ? "https://digilist.no/en/bookingsystem-kommune" : "https://digilist.no/bookingsystem-kommune"}
-        ogImage="https://digilist.no/og-image.png"
+        canonical={en ? "https://info.digilist.no/en/bookingsystem-kommune" : "https://info.digilist.no/bookingsystem-kommune"}
+        ogImage="https://info.digilist.no/og-image.png"
         faq={c.faq.map((q) => ({
           question: q.question,
           answer: faqAnswerPlain(q.answer),
         }))}
         breadcrumbs={[
-          { name: "Hjem", url: "https://digilist.no/" },
-          { name: "Bookingsystem for kommuner", url: "https://digilist.no/bookingsystem-kommune" },
+          { name: "Hjem", url: "https://info.digilist.no/" },
+          { name: "Bookingsystem for kommuner", url: "https://info.digilist.no/bookingsystem-kommune" },
         ]}
       />
       <ProgressRail />

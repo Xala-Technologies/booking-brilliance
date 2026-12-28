@@ -37,7 +37,7 @@ Utstyr ligger spredt. Hos maskinutleiere, i byggevarehus, i annonser og i nabola
 
 Det koster tid, og ofte mister du helgen du hadde satt av. Når noen endelig svarer, er maskinen kanskje allerede leid ut.
 
-Start heller med ledigheten. Sjekk om utleieren har en kalender som viser om utstyret er ledig for dine datoer, og om du kan booke direkte uten å vente på svar. Vil du se bredden først, kan du [se utstyrskategoriene](https://digilist.no/utstyr) før du snevrer inn.
+Start heller med ledigheten. Sjekk om utleieren har en kalender som viser om utstyret er ledig for dine datoer, og om du kan booke direkte uten å vente på svar. Vil du se bredden først, kan du [se utstyrskategoriene](https://info.digilist.no/utstyr) før du snevrer inn.
 
 ## Hentingen blir planlagt etter at maskinen er booket
 
@@ -69,9 +69,9 @@ Avbestillingsreglene settes av utleier. Spør etter dem og les dem før du booke
 
 De fem feilene har samme svar. Les annonsen før du booker. Sjekk pris for hele perioden, ledighet, henting eller levering, tilstand og tilbehør, og avbestilling. Mangler noe i annonsen, spør utleieren før du booker.
 
-Gjør det i god tid, ikke på lørdag morgen med hagen full av planer. Du kan også leie [telt og bord hvis hagen skal brukes til fest etterpå](https://digilist.no/utstyr/festutstyr).
+Gjør det i god tid, ikke på lørdag morgen med hagen full av planer. Du kan også leie [telt og bord hvis hagen skal brukes til fest etterpå](https://info.digilist.no/utstyr/festutstyr).
 
-[Les mer om å leie verktøy og maskiner på Digilist](https://digilist.no/utstyr/verktoy-maskiner).
+[Les mer om å leie verktøy og maskiner på Digilist](https://info.digilist.no/utstyr/verktoy-maskiner).
 
 ## Ofte stilte spørsmål
 

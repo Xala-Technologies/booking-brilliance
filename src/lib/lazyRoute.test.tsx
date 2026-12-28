@@ -14,7 +14,7 @@ import { isStaleChunkError, lazyRoute, type ReloadWindow } from "./lazyRoute";
  * clicking "Blogg" landed on a blank page.
  */
 const STALE = new Error(
-  "Failed to fetch dynamically imported module: https://digilist.no/assets/Blog-BuR9BW3m.js",
+  "Failed to fetch dynamically imported module: https://info.digilist.no/assets/Blog-BuR9BW3m.js",
 );
 
 function fakeWindow() {
@@ -50,7 +50,7 @@ class Catcher extends React.Component<
 describe("isStaleChunkError", () => {
   it("matches how each engine words a missing chunk", () => {
     for (const message of [
-      "Failed to fetch dynamically imported module: https://digilist.no/assets/Blog-BuR9BW3m.js",
+      "Failed to fetch dynamically imported module: https://info.digilist.no/assets/Blog-BuR9BW3m.js",
       "error loading dynamically imported module: /assets/PageTransition-DzqVeFND.js",
       "Importing a module script failed.",
       "Unable to preload CSS for /assets/Blog-BuR9BW3m.css",

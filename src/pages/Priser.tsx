@@ -32,10 +32,10 @@ export default function Priser() {
         title={t(locale, "pricing.title")}
         description={t(locale, "pricing.description")}
         keywords={t(locale, "pricing.keywords")}
-        canonical="https://digilist.no/priser"
+        canonical="https://info.digilist.no/priser"
         breadcrumbs={[
-          { name: "Hjem", url: "https://digilist.no/" },
-          { name: "Priser", url: "https://digilist.no/priser" },
+          { name: "Hjem", url: "https://info.digilist.no/" },
+          { name: "Priser", url: "https://info.digilist.no/priser" },
         ]}
         faq={faq.map((f) => ({ question: f.q, answer: f.a }))}
       />

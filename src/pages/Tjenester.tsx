@@ -92,10 +92,10 @@ export default function Tjenester() {
       seoTitle="Book tjenester: catering, DJ, musiker og dekor | Digilist"
       seoDescription="Book tjenester til arrangementet: catering, DJ, musiker og dekor. Se pris, sjekk ledig dato og book leverandør nær deg med Vipps. Alt samlet ett sted."
       keywords="tjenester, bestille catering, leie DJ, leie musiker, leie dekor, catering til bryllup, DJ til fest, book leverandør, tjenester til arrangement"
-      canonical="https://digilist.no/tjenester"
+      canonical="https://info.digilist.no/tjenester"
       breadcrumbsSeo={[
-        { name: "Hjem", url: "https://digilist.no/" },
-        { name: "Tjenester", url: "https://digilist.no/tjenester" },
+        { name: "Hjem", url: "https://info.digilist.no/" },
+        { name: "Tjenester", url: "https://info.digilist.no/tjenester" },
       ]}
       heroImage="/images/cat/dekor.jpg"
       heroIcon={Sparkles}

@@ -53,7 +53,7 @@ Skal du inn i en spesifikk lokaltype, går [guiden til møterom i kommunen](/blo
 4. Sjekk parkering, kollektivforbindelse og trinnfri adkomst hvis det er relevant for gjestene dine.
 5. Avklar hva som er inkludert i prisen, og hva som må bestilles i tillegg.
 
-Når du vet hvilke egenskaper som betyr noe for deg, blir sammenligningen enkel: [søk og sammenlign ledige lokaler på Digilist](https://digilist.no) med kapasitet, utstyr og fasiliteter synlige for hvert lokale, og book direkte når du har funnet det som faktisk passer.
+Når du vet hvilke egenskaper som betyr noe for deg, blir sammenligningen enkel: [søk og sammenlign ledige lokaler på Digilist](https://info.digilist.no) med kapasitet, utstyr og fasiliteter synlige for hvert lokale, og book direkte når du har funnet det som faktisk passer.
 
 ## Vanlige spørsmål
 

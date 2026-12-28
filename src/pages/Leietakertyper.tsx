@@ -21,12 +21,12 @@ const Leietakertyper = () => {
         title={c.metaTitle}
         description={c.metaDescription}
         keywords={c.keywords}
-        canonical="https://digilist.no/leietakertyper"
-        ogImage="https://digilist.no/images/blog/leietakertyper.webp"
+        canonical="https://info.digilist.no/leietakertyper"
+        ogImage="https://info.digilist.no/images/blog/leietakertyper.webp"
         faq={c.faq}
         breadcrumbs={[
-          { name: "Hjem", url: "https://digilist.no/" },
-          { name: "Leietakertyper", url: "https://digilist.no/leietakertyper" },
+          { name: "Hjem", url: "https://info.digilist.no/" },
+          { name: "Leietakertyper", url: "https://info.digilist.no/leietakertyper" },
         ]}
       />
       <Navbar />

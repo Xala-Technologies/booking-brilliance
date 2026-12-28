@@ -59,11 +59,11 @@ Spør om rengjøring er med i leien eller må bestilles, hva som må være gjort
 
 Lørdag er den mest ettertraktede dagen, og det merkes både på pris og på hvor lett det er å få lokalet. Et LAN fra fredag til lørdag, eller i en roligere periode av året, kan være lettere å få til.
 
-Spør om utleieren har andre priser på hverdager eller utenom høysesong, og hvor tidlig du bør reservere. Lokaler som også brukes av faste spillklubber, finner du under [hobbyklubb](https://digilist.no/leie/hobbyklubb), men et LAN over natten er et eget arrangement og må avtales for seg.
+Spør om utleieren har andre priser på hverdager eller utenom høysesong, og hvor tidlig du bør reservere. Lokaler som også brukes av faste spillklubber, finner du under [hobbyklubb](https://info.digilist.no/leie/hobbyklubb), men et LAN over natten er et eget arrangement og må avtales for seg.
 
-Vil du vite omtrent hvor stort rommet bør være, kan du bruke [kapasitetskalkulatoren](https://digilist.no/verktoy/kapasitetskalkulator). Kalkulatoren for leie har ingen egen type for LAN, så grendehus eller foreningslokale er bare den nærmeste tilnærmingen. Resultatet er et estimat, ikke et tilbud.
+Vil du vite omtrent hvor stort rommet bør være, kan du bruke [kapasitetskalkulatoren](https://info.digilist.no/verktoy/kapasitetskalkulator). Kalkulatoren for leie har ingen egen type for LAN, så grendehus eller foreningslokale er bare den nærmeste tilnærmingen. Resultatet er et estimat, ikke et tilbud.
 
-[Få et veiledende prisintervall, og velg grendehus / foreningslokale som nærmeste type](https://digilist.no/verktoy/leiepriskalkulator)
+[Få et veiledende prisintervall, og velg grendehus / foreningslokale som nærmeste type](https://info.digilist.no/verktoy/leiepriskalkulator)
 
 ## Ofte stilte spørsmål
 

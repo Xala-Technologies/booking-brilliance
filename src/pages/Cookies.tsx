@@ -26,18 +26,18 @@ const Cookies = () => {
         title={doc.metaTitle}
         description={doc.metaDescription}
         canonical={
-          en ? "https://digilist.no/en/cookies" : "https://digilist.no/cookies"
+          en ? "https://info.digilist.no/en/cookies" : "https://info.digilist.no/cookies"
         }
         breadcrumbs={[
           {
             name: t(locale, "nav.home"),
-            url: en ? "https://digilist.no/en" : "https://digilist.no/",
+            url: en ? "https://info.digilist.no/en" : "https://info.digilist.no/",
           },
           {
             name: doc.title,
             url: en
-              ? "https://digilist.no/en/cookies"
-              : "https://digilist.no/cookies",
+              ? "https://info.digilist.no/en/cookies"
+              : "https://info.digilist.no/cookies",
           },
         ]}
       />

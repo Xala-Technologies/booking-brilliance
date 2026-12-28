@@ -112,4 +112,4 @@ Bruk disse spørsmålene i dialogfasen, gjerne som del av en Request for Informa
 
 Hvis du vil se hvordan Digilists integrasjoner fungerer i praksis, ID-porten, Altinn-kobling, API og økonomiintegrasjon, kan du booke en teknisk demo tilpasset din kommunes infrastruktur.
 
-**[Book demo av Digilists integrasjoner →](https://digilist.no/demo)**
+**[Book demo av Digilists integrasjoner →](https://info.digilist.no/demo)**

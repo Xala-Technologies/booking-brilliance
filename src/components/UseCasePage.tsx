@@ -148,16 +148,16 @@ export default function UseCasePage({
         title={seoTitle}
         description={seoDescription}
         keywords={keywords}
-        canonical={`https://digilist.no${basePath}/${slug}`}
+        canonical={`https://info.digilist.no${basePath}/${slug}`}
         breadcrumbs={[
-          { name: "Hjem", url: "https://digilist.no/" },
+          { name: "Hjem", url: "https://info.digilist.no/" },
           {
             name: parentCrumb.name,
-            url: `https://digilist.no${parentCrumb.path}`,
+            url: `https://info.digilist.no${parentCrumb.path}`,
           },
           {
             name: breadcrumb,
-            url: `https://digilist.no${basePath}/${slug}`,
+            url: `https://info.digilist.no${basePath}/${slug}`,
           },
         ]}
         faq={faq}

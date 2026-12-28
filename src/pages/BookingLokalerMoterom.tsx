@@ -47,12 +47,12 @@ const BookingLokalerMoterom = () => {
         title={c.metaTitle}
         description="Bookingsystem for lokaler og møterom: sanntidskalender, Vipps, BankID, EHF og sesongleie. For kommuner, selskapslokaler, idrettshaller og kulturhus."
         keywords="lokaler bookingsystem, bookingsystem for lokaler, bookingsystem lokaler, booking av lokaler og møterom, booking lokale, booking møterom, leie lokale, leie møterom, bookingplattform Norge, kommunal booking, selskapslokale booking, idrettshall booking, kulturhus booking, Vipps booking, BankID booking, EHF, sesongleie"
-        canonical={en ? "https://digilist.no/en/booking-av-lokaler-og-moterom" : "https://digilist.no/booking-av-lokaler-og-moterom"}
+        canonical={en ? "https://info.digilist.no/en/booking-av-lokaler-og-moterom" : "https://info.digilist.no/booking-av-lokaler-og-moterom"}
         breadcrumbs={[
-          { name: "Hjem", url: "https://digilist.no/" },
+          { name: "Hjem", url: "https://info.digilist.no/" },
           {
             name: c.crumb,
-            url: "https://digilist.no/booking-av-lokaler-og-moterom",
+            url: "https://info.digilist.no/booking-av-lokaler-og-moterom",
           },
         ]}
         faq={c.faq}

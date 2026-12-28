@@ -118,9 +118,9 @@ export function inventedLinks(reply: string, allowedPages: readonly string[] = [
   return found.filter((link) => {
     if (allowed.has(link)) return false;
     // A bare origin is fine; a made-up path on it is not.
-    if (/^https?:\/\/(www\.)?digilist\.no\/?$/i.test(link)) return false;
+    if (/^https?:\/\/(www\.|info\.)?digilist\.no\/?$/i.test(link)) return false;
     // Allow an offered page even when cited with the full origin.
-    const path = link.replace(/^https?:\/\/(www\.)?digilist\.no/i, "");
+    const path = link.replace(/^https?:\/\/(www\.|info\.)?digilist\.no/i, "");
     return !allowed.has(path);
   });
 }

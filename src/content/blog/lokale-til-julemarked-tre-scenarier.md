@@ -37,7 +37,7 @@ Et idrettslag, et husflidslag eller en velforening leier ut bodplasser til mange
 
 Lokalet må ha nok veggplass og gulvplass til at bodene kan stå uten å stenge gangene. Rømningsveiene skal være frie hele dagen, også når det er fullt.
 
-Spør utleieren: om bodene kan stå langs veggene, hvor stikkontaktene sitter og hvor mye som kan kobles til samtidig, og hvor rømningsveiene går. Trenger dere ekstra bord eller telt, se [festutstyr](https://digilist.no/utstyr/festutstyr) etter at du vet hva lokalet har.
+Spør utleieren: om bodene kan stå langs veggene, hvor stikkontaktene sitter og hvor mye som kan kobles til samtidig, og hvor rømningsveiene går. Trenger dere ekstra bord eller telt, se [festutstyr](https://info.digilist.no/utstyr/festutstyr) etter at du vet hva lokalet har.
 
 ## Scenario 3: Et lite nabolagsmarked med salg og servering
 
@@ -45,7 +45,7 @@ Et borettslag eller en gjeng naboer vil ha et lite marked med noen boder, gløgg
 
 Lokalet bør ha kjøkken eller i det minste vask og strøm til vaffeljern og kaffetrakter. Et rom der folk kan stå og spise uten å blokkere bodene, gjør dagen roligere.
 
-Spør utleieren: om kjøkkenet er med, om det finnes vask, hvem som rydder, og om det er regler for matsalg. Vil du leie utstyr til serveringen, har vi samlet det i [leie utstyr til fest](https://digilist.no/blogg/leie-utstyr-til-fest-telt-bord-lyd-servering).
+Spør utleieren: om kjøkkenet er med, om det finnes vask, hvem som rydder, og om det er regler for matsalg. Vil du leie utstyr til serveringen, har vi samlet det i [leie utstyr til fest](https://info.digilist.no/blogg/leie-utstyr-til-fest-telt-bord-lyd-servering).
 
 <!-- price-block: shared -->
 
@@ -55,9 +55,9 @@ Alle tre markedene har besøkende som kommer og går. Flyten blir best når inng
 
 Strøm er det som oftest glemmes. Sjekk hvor kontaktene er før du plasserer bodene, ikke etterpå. Opprydding bør avtales skriftlig, sammen med når lokalet skal være tomt.
 
-Hvor stort lokalet må være, avhenger av antall boder og hvor mange som er inne samtidig. Kapasitetskalkulatoren har ikke noe eget oppsett for marked, men mingling/stående er den nærmeste tilnærmingen. Bruk tallet som et utgangspunkt, og sjekk alltid lokalets oppgitte kapasitet. Vil du ha et overslag over leien, kan du bruke [leiepriskalkulatoren](https://digilist.no/verktoy/leiepriskalkulator).
+Hvor stort lokalet må være, avhenger av antall boder og hvor mange som er inne samtidig. Kapasitetskalkulatoren har ikke noe eget oppsett for marked, men mingling/stående er den nærmeste tilnærmingen. Bruk tallet som et utgangspunkt, og sjekk alltid lokalets oppgitte kapasitet. Vil du ha et overslag over leien, kan du bruke [leiepriskalkulatoren](https://info.digilist.no/verktoy/leiepriskalkulator).
 
-[Regn ut omtrent hvor stort lokale markedet trenger, med oppsettet for stående besøkende](https://digilist.no/verktoy/kapasitetskalkulator)
+[Regn ut omtrent hvor stort lokale markedet trenger, med oppsettet for stående besøkende](https://info.digilist.no/verktoy/kapasitetskalkulator)
 
 ## Ofte stilte spørsmål
 

@@ -118,4 +118,4 @@ Du må normalt være myndig, altså fylt 18 år, for å stå som ansvarlig for e
 
 ## Kom i gang
 
-En digital oversikt gjør det raskere for innbyggere å finne og booke lokaler, og enklere for kommunen å holde ledighet oppdatert. Vil du se hvordan innbyggerne i din kommune kan finne og booke møterom i sitt område uten å ringe rundt? [Book en demo](https://digilist.no/demo) med oss, så viser vi løsningen i praksis.
+En digital oversikt gjør det raskere for innbyggere å finne og booke lokaler, og enklere for kommunen å holde ledighet oppdatert. Vil du se hvordan innbyggerne i din kommune kan finne og booke møterom i sitt område uten å ringe rundt? [Book en demo](https://info.digilist.no/demo) med oss, så viser vi løsningen i praksis.

@@ -43,7 +43,7 @@ function parseArgs(argv: string[]): Args {
     return i !== -1 && argv[i + 1] ? (argv[i + 1] as string) : null;
   };
   return {
-    endpoint: get("--endpoint") ?? "https://digilist.no/api/chat",
+    endpoint: get("--endpoint") ?? "https://info.digilist.no/api/chat",
     limit: Number(get("--limit") ?? ALL.length),
     id: get("--id"),
     // The endpoint is rate-limited and this is not a load test.

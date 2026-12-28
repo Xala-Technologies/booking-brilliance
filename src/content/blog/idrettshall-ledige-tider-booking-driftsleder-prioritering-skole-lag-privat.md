@@ -84,4 +84,4 @@ Skulle håndballaget melde rettidig avbud dagen før, går timen automatisk til 
 
 ## Vil du se prioriteringen i praksis?
 
-Book en demo, så viser vi hvordan din hallkalender kan håndtere ledige tider, prioritering mellom skole, lag og privat leie, og rapportering til spillemidler i ett system. [Book demo](https://digilist.no/demo).
+Book en demo, så viser vi hvordan din hallkalender kan håndtere ledige tider, prioritering mellom skole, lag og privat leie, og rapportering til spillemidler i ett system. [Book demo](https://info.digilist.no/demo).

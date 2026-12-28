@@ -58,7 +58,7 @@ export default function Sok() {
       <SEO
         title={t(locale, "sokPage.title")}
         description={t(locale, "sokPage.description")}
-        canonical={`https://digilist.no${prefix}/sok`}
+        canonical={`https://info.digilist.no${prefix}/sok`}
         robots="noindex, follow"
       />
       <Navbar />

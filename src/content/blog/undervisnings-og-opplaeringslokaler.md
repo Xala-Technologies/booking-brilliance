@@ -69,4 +69,4 @@ Nei. Ledigheten vises i sanntid i kalenderen, sammen med pris og utstyr, slik at
 
 ## Kom i gang med undervisnings- og opplæringslokaler
 
-Enten du driver en språkskole med faste kveldskurs, arrangerer enkeltkurs som selges ut på kort varsel, eller planlegger en flerdagers sertifiseringsrekke for en opplæringsleverandør, handler det om det samme: å se pris og ledighet med én gang, og å kunne bekrefte bookingen selv. Vil du se hvordan Digilist gjør undervisningslokaler rimelige og lett-bookbare for din organisasjon? [Book en demo](https://digilist.no/demo) med oss, så viser vi løsningen i praksis.
+Enten du driver en språkskole med faste kveldskurs, arrangerer enkeltkurs som selges ut på kort varsel, eller planlegger en flerdagers sertifiseringsrekke for en opplæringsleverandør, handler det om det samme: å se pris og ledighet med én gang, og å kunne bekrefte bookingen selv. Vil du se hvordan Digilist gjør undervisningslokaler rimelige og lett-bookbare for din organisasjon? [Book en demo](https://info.digilist.no/demo) med oss, så viser vi løsningen i praksis.

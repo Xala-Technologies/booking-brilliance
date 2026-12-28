@@ -287,7 +287,7 @@ const FAQ_EN: readonly QA[] = [
   {
     question: "Is this for private operators, or only for municipalities?",
     answer:
-      "This page is for private operators of venues. Municipalities use the booking system for municipalities (https://digilist.no/bookingsystem-kommune). Same product family, different landing page.",
+      "This page is for private operators of venues. Municipalities use the booking system for municipalities (https://info.digilist.no/bookingsystem-kommune). Same product family, different landing page.",
   },
   {
     question: "How does my venue get more visibility?",

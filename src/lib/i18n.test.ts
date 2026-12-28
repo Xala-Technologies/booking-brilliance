@@ -48,8 +48,8 @@ describe("hreflang", () => {
     const fromEn = hreflangFor("/en/blogg");
     expect(fromNb).toEqual(fromEn);
     expect(fromNb.map((h) => h.hrefLang)).toEqual(["nb-NO", "en", "x-default"]);
-    expect(fromNb[0]?.href).toBe("https://digilist.no/blogg");
-    expect(fromNb[1]?.href).toBe("https://digilist.no/en/blogg");
+    expect(fromNb[0]?.href).toBe("https://info.digilist.no/blogg");
+    expect(fromNb[1]?.href).toBe("https://info.digilist.no/en/blogg");
   });
 
   it("emits NOTHING for an untranslated page", () => {
@@ -65,7 +65,7 @@ describe("hreflang", () => {
     // actually serve. Checked on a page that IS translated — the homepage is
     // deliberately not, until an English one exists.
     const tags = hreflangFor("/blogg");
-    expect(tags.find((h) => h.hrefLang === "x-default")?.href).toBe("https://digilist.no/blogg");
+    expect(tags.find((h) => h.hrefLang === "x-default")?.href).toBe("https://info.digilist.no/blogg");
   });
 
   it("treats a trailing slash as the same page", () => {
@@ -223,8 +223,8 @@ describe("blog pairing — from frontmatter, because the map would go stale", ()
     const fromNb = blogHreflang(posts[0] as PostLocale, posts);
     const fromEn = blogHreflang(posts[1] as PostLocale, posts);
     expect(fromNb).toEqual(fromEn);
-    expect(fromNb[1]?.href).toBe("https://digilist.no/en/blogg/what-digilist-costs");
-    expect(fromNb[0]?.href).toBe("https://digilist.no/blogg/hva-koster-digilist");
+    expect(fromNb[1]?.href).toBe("https://info.digilist.no/en/blogg/what-digilist-costs");
+    expect(fromNb[0]?.href).toBe("https://info.digilist.no/blogg/hva-koster-digilist");
   });
 
   it("emits nothing for a post whose translation has not been written", () => {

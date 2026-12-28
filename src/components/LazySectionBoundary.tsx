@@ -4,7 +4,7 @@ import React from "react";
  * Keeps a lazy chunk that fails to load from taking the whole page down.
  *
  * geoqa #291 (run_1787135986789_narvik-desktop-browse-92, narvik-desktop,
- * https://digilist.no): "Failed to fetch dynamically imported module:
+ * https://info.digilist.no): "Failed to fetch dynamically imported module:
  * /assets/AiAgentsSection-*.js" was thrown while the homepage hydrated.
  * Nothing above React.lazy caught it, so React tore down the entire root and
  * the prerendered HTML was replaced by an empty <div id="root">. The browse

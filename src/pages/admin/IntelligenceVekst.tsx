@@ -788,7 +788,7 @@ export function VekstKeywords() {
                         className="text-accent-text hover:underline"
                       >
                         {c.coverage.best_match_url.replace(
-                          "https://digilist.no",
+                          "https://info.digilist.no",
                           "",
                         )}
                       </a>

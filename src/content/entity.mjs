@@ -20,7 +20,7 @@
 //   - src/content/about.ts      (founded 2024, publisher Xala Technologies AS)
 // If a schema field needs a fact none of those state, the field is omitted.
 
-export const BASE_URL = "https://digilist.no";
+export const BASE_URL = "https://info.digilist.no";
 
 /**
  * The definitional sentence — "Digilist er …".

@@ -37,7 +37,7 @@ Sammenlign derfor totalpris mot totalpris. Den laveste nattprisen er ikke alltid
 
 Hver hytte har en sanntidskalender. Velg innsjekk og utsjekk, så ser du hvilke netter som er ledige, og du kan booke direkte. Du trenger ikke vente på svar på en melding for å vite om helgen allerede er tatt. Har dere litt slakk i datoene, prøv et par varianter i kalenderen.
 
-Dette betyr mest i ferier. Familier i vinterferie, sommerferie eller påske trenger nok sengeplasser og en hytte som faktisk er ledig i skoleferien. Skal du leie hytte i vinterferien, start med datoene, ikke med bildene. Hytte ligger under [overnatting](https://digilist.no/overnatting) på Digilist, sammen med leilighet og rom.
+Dette betyr mest i ferier. Familier i vinterferie, sommerferie eller påske trenger nok sengeplasser og en hytte som faktisk er ledig i skoleferien. Skal du leie hytte i vinterferien, start med datoene, ikke med bildene. Hytte ligger under [overnatting](https://info.digilist.no/overnatting) på Digilist, sammen med leilighet og rom.
 
 ## Sengeplasser og maks antall gjester er to tall
 
@@ -59,13 +59,13 @@ Les dem før du bekrefter, særlig hvis planene kan endre seg. Skal flere famili
 
 ## Feriehus og leilighet sjekkes på samme måte
 
-De fem antakelsene gjelder ikke bare hytter. Ser du på [feriehus](https://digilist.no/overnatting/feriehus) eller [leilighet](https://digilist.no/overnatting/leilighet), still de samme spørsmålene: Hvilke netter er ledige? Hvor mange sengeplasser er det? Hvor mange gjester kan være med? Hva er totalprisen?
+De fem antakelsene gjelder ikke bare hytter. Ser du på [feriehus](https://info.digilist.no/overnatting/feriehus) eller [leilighet](https://info.digilist.no/overnatting/leilighet), still de samme spørsmålene: Hvilke netter er ledige? Hvor mange sengeplasser er det? Hvor mange gjester kan være med? Hva er totalprisen?
 
 <!-- price-block: shared -->
 
 ## Se totalprisen før du booker
 
-Fire tall, fire sjekker: antall netter, sengeplasser, maks antall gjester og totalprisen. Har du alle fire foran deg, booker du på tall og ikke på håp. [Finn hytte med totalprisen synlig før du booker](https://digilist.no/overnatting/hytte).
+Fire tall, fire sjekker: antall netter, sengeplasser, maks antall gjester og totalprisen. Har du alle fire foran deg, booker du på tall og ikke på håp. [Finn hytte med totalprisen synlig før du booker](https://info.digilist.no/overnatting/hytte).
 
 ## Ofte stilte spørsmål
 

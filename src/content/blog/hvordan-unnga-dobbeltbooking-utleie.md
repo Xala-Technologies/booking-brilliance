@@ -115,7 +115,7 @@ Innbyggeren ser ledig eller opptatt før hen sender. Saksbehandleren godkjenner 
 
 Én booking skal skrive til kalenderen. Outlook, Google Kalender og iCal viser det samme, med kontroll og logg hos saksbehandleren.
 
-[Se kalendersynk](https://digilist.no/kanaler)
+[Se kalendersynk](https://info.digilist.no/kanaler)
 
 ## Relaterte artikler
 

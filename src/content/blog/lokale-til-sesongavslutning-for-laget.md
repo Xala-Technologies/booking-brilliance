@@ -35,15 +35,15 @@ Til slutt tar én av foreldrene på seg å finne lokale. Det er det første gode
 
 Den som booker, starter med å telle, og oppdager raskt at gjestelisten vokser. Spillerne og trenerne er selvsagte. Men skal søsken være med? Og besteforeldrene som har stått på tribunen hele sesongen?
 
-Laget bestemmer seg for at alle i familien er velkomne, og da endrer programmet seg også. En sittende middag krever mer plass enn en kveld der folk går rundt med en tallerken og prater. [Kapasitetskalkulatoren](https://digilist.no/verktoy/kapasitetskalkulator) har oppsett for både sittende middag og mingling, og gir et planleggingstall å gå ut fra. Det er likevel lokalets oppgitte kapasitet som gjelder.
+Laget bestemmer seg for at alle i familien er velkomne, og da endrer programmet seg også. En sittende middag krever mer plass enn en kveld der folk går rundt med en tallerken og prater. [Kapasitetskalkulatoren](https://info.digilist.no/verktoy/kapasitetskalkulator) har oppsett for både sittende middag og mingling, og gir et planleggingstall å gå ut fra. Det er likevel lokalets oppgitte kapasitet som gjelder.
 
 *Bestem programmet før du teller plasser, for det er programmet som avgjør hvor mye plass dere trenger.*
 
 ## Hva lokalet må ha: bord, kjøkkenadgang og plass til en prisutdeling
 
-Foreldrene vil gjerne ta med mat selv, slik de alltid har gjort på dugnad. Da blir kjøkkenet viktigere enn utsikten. Den som booker, spør om kjøkkenadgang er med i leien, om det finnes kjøleskap og servise, og om det er regler for hva som kan lages der. Vil laget heller slippe matlagingen, spør utleieren om [catering](https://digilist.no/tjenester/catering) er lov, og om de har en leverandør de pleier å bruke.
+Foreldrene vil gjerne ta med mat selv, slik de alltid har gjort på dugnad. Da blir kjøkkenet viktigere enn utsikten. Den som booker, spør om kjøkkenadgang er med i leien, om det finnes kjøleskap og servise, og om det er regler for hva som kan lages der. Vil laget heller slippe matlagingen, spør utleieren om [catering](https://info.digilist.no/tjenester/catering) er lov, og om de har en leverandør de pleier å bruke.
 
-Så er det prisutdelingen. Treneren skal si noen ord, og hver spiller skal fram og hente noe. Det krever et sted i rommet der alle kan se, og at en enkel tale høres helt bakerst. Spør utleieren om lokalet har lydanlegg. Har det ikke det, bør dere avklare om dere kan ta med [lyd og lys](https://digilist.no/utstyr/lyd-og-lys) selv.
+Så er det prisutdelingen. Treneren skal si noen ord, og hver spiller skal fram og hente noe. Det krever et sted i rommet der alle kan se, og at en enkel tale høres helt bakerst. Spør utleieren om lokalet har lydanlegg. Har det ikke det, bør dere avklare om dere kan ta med [lyd og lys](https://info.digilist.no/utstyr/lyd-og-lys) selv.
 
 *Tenk på kvelden som tre deler: mat, prisutdeling og tid til å prate. Lokalet må fungere for alle tre.*
 
@@ -71,7 +71,7 @@ Da sesongen var over, skrev den som booket et kort notat til neste års foreldre
 
 Det viktigste laget lærte, var at lokalet var den enkle delen. Det som gjorde kvelden god, var at noen bestemte programmet, spurte om kjøkkenet og avtalte ryddingen før festen startet.
 
-[Få et veiledende prisintervall, med grendehus eller foreningslokale som utgangspunkt.](https://digilist.no/verktoy/leiepriskalkulator)
+[Få et veiledende prisintervall, med grendehus eller foreningslokale som utgangspunkt.](https://info.digilist.no/verktoy/leiepriskalkulator)
 
 ## Ofte stilte spørsmål
 

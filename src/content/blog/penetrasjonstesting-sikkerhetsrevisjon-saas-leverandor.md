@@ -72,7 +72,7 @@ Større SaaS-leverandører tilbyr bug bounty: en betalingsstruktur for at ekster
 
 Hvis en leverandør ikke har en kanal for å motta sårbarhetsrapporter fra eksterne, betyr det at en forsker som finner noe må enten varsle leverandøren via vanlige kanaler (som ofte ignoreres) eller publisere funnet, i verste fall sammen med eksploiten.
 
-Sjekk om leverandøren har `https://digilist.no/.well-known/security.txt`. Hvis ikke, spør hvorfor.
+Sjekk om leverandøren har `https://info.digilist.no/.well-known/security.txt`. Hvis ikke, spør hvorfor.
 
 ## ISO 27001 vs faktisk arbeid
 

@@ -157,7 +157,7 @@ export default function Transparens() {
       <SEO
         title={t(locale, "tr.metaTitle")}
         description={t(locale, "tr.metaDescription")}
-        canonical="https://digilist.no/transparens"
+        canonical="https://info.digilist.no/transparens"
       />
       <ProgressRail />
       <Navbar />

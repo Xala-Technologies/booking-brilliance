@@ -57,9 +57,9 @@ Rådet: be om totalen, ikke bare grunnleien, og spør hva som er med før du sam
 
 ## Hvem du spør: hotell og konferansesenter mot kulturkontoret
 
-Konferanselokaler ligger spredt, på hoteller, i egne senter og i kulturhus. Prisen er sjelden oppgitt, og om prosjektor, lyd, wifi og grupperom er med, vet du ofte ikke før langt ut i dialogen. Les mer om lokaletypen [konferanselokale](https://digilist.no/leie/konferanselokale).
+Konferanselokaler ligger spredt, på hoteller, i egne senter og i kulturhus. Prisen er sjelden oppgitt, og om prosjektor, lyd, wifi og grupperom er med, vet du ofte ikke før langt ut i dialogen. Les mer om lokaletypen [konferanselokale](https://info.digilist.no/leie/konferanselokale).
 
-Kulturhus og samfunnshus leies ofte ut via kommunens sider, e-post til kulturkontoret eller telefon i åpningstiden. Det kan ta litt tid å få svar, så start tidlig. Les mer om lokaletypen [kulturhus](https://digilist.no/leie/kulturhus).
+Kulturhus og samfunnshus leies ofte ut via kommunens sider, e-post til kulturkontoret eller telefon i åpningstiden. Det kan ta litt tid å få svar, så start tidlig. Les mer om lokaletypen [kulturhus](https://info.digilist.no/leie/kulturhus).
 
 Rådet: still de samme spørsmålene til begge, slik at svarene faktisk kan sammenlignes.
 
@@ -69,9 +69,9 @@ Rådet: still de samme spørsmålene til begge, slik at svarene faktisk kan samm
 
 Konferanselokalet passer når programmet trenger grupperom, parallellsesjoner og møteteknikk som er klar til bruk, og når du vil ha servering i samme hus.
 
-Kulturhuset passer når dagen handler om ett stort publikum, en scene og en sal med plass til mange, og når et kjøkken i huset er nok. Uansett valg er det lokaltype og størrelse som betyr mest for prisen, deretter sted, ukedag og sesong. Er du usikker på hvor stort rommet må være, kan du bruke [kapasitetskalkulatoren](https://digilist.no/verktoy/kapasitetskalkulator).
+Kulturhuset passer når dagen handler om ett stort publikum, en scene og en sal med plass til mange, og når et kjøkken i huset er nok. Uansett valg er det lokaltype og størrelse som betyr mest for prisen, deretter sted, ukedag og sesong. Er du usikker på hvor stort rommet må være, kan du bruke [kapasitetskalkulatoren](https://info.digilist.no/verktoy/kapasitetskalkulator).
 
-[Sammenlign konferanselokale og kulturhus i leiepriskalkulatoren](https://digilist.no/verktoy/leiepriskalkulator)
+[Sammenlign konferanselokale og kulturhus i leiepriskalkulatoren](https://info.digilist.no/verktoy/leiepriskalkulator)
 
 ## Ofte stilte spørsmål
 

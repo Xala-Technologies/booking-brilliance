@@ -65,7 +65,7 @@ Den vanligste flaskehalsen er ikke at det mangler selskapslokaler, men at ingen 
 
 ## Kom i gang
 
-Enten du planlegger en bursdag, et jubileum eller et annet privat selskap, er stegene de samme: bestem antall gjester, sjekk ledige datoer, og sammenlign totalpris før du booker. [Prøv Digilist](https://digilist.no) og finn selskapslokalet som passer til ditt arrangement.
+Enten du planlegger en bursdag, et jubileum eller et annet privat selskap, er stegene de samme: bestem antall gjester, sjekk ledige datoer, og sammenlign totalpris før du booker. [Prøv Digilist](https://info.digilist.no) og finn selskapslokalet som passer til ditt arrangement.
 
 ## Vanlige spørsmål
 

@@ -32,7 +32,7 @@ export interface AgentSpokeContent {
 }
 
 const AgentSpokeLayout = ({ content }: { content: AgentSpokeContent }) => {
-  const url = `https://digilist.no/ai-agenter/${content.slug}`;
+  const url = `https://info.digilist.no/ai-agenter/${content.slug}`;
   return (
     <>
       <SEO
@@ -41,8 +41,8 @@ const AgentSpokeLayout = ({ content }: { content: AgentSpokeContent }) => {
         keywords={content.keywords.join(", ")}
         canonical={url}
         breadcrumbs={[
-          { name: "Hjem", url: "https://digilist.no/" },
-          { name: "AI-agenter", url: "https://digilist.no/ai-agenter" },
+          { name: "Hjem", url: "https://info.digilist.no/" },
+          { name: "AI-agenter", url: "https://info.digilist.no/ai-agenter" },
           { name: content.breadcrumbLabel, url },
         ]}
         faq={content.faq}

@@ -17,8 +17,8 @@ const Personvern = () => {
   const en = locale === "en";
   const doc = legalDoc(PRIVACY_POLICY, locale);
   const url = en
-    ? "https://digilist.no/en/personvern"
-    : "https://digilist.no/personvern";
+    ? "https://info.digilist.no/en/personvern"
+    : "https://info.digilist.no/personvern";
 
   return (
     <div className="min-h-screen bg-background">
@@ -29,7 +29,7 @@ const Personvern = () => {
         breadcrumbs={[
           {
             name: t(locale, "nav.home"),
-            url: en ? "https://digilist.no/en" : "https://digilist.no/",
+            url: en ? "https://info.digilist.no/en" : "https://info.digilist.no/",
           },
           { name: doc.title, url },
         ]}

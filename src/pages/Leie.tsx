@@ -79,10 +79,10 @@ const Leie = () => {
         title={c.metaTitle}
         description={c.metaDescription}
         keywords={c.keywords}
-        canonical={en ? "https://digilist.no/en/leie" : "https://digilist.no/leie"}
+        canonical={en ? "https://info.digilist.no/en/leie" : "https://info.digilist.no/leie"}
         breadcrumbs={[
-          { name: "Hjem", url: "https://digilist.no/" },
-          { name: "Leie", url: "https://digilist.no/leie" },
+          { name: "Hjem", url: "https://info.digilist.no/" },
+          { name: "Leie", url: "https://info.digilist.no/leie" },
         ]}
         faq={c.faq}
         service

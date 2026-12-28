@@ -44,19 +44,19 @@ Sjekk det tidlig. Det påvirker hva dere planlegger å servere, og hvem som tar 
 
 Antall gjester er ikke ett tall. Kapasiteten står på hvert sted, både for bordsetting i låven og mingling på tunet.
 
-Tell gjestene først. Tenk så på hvordan kvelden skal se ut. Skal alle sitte samtidig, er det bordsettingen som teller. Skal folk gå inn og ut og stå i grupper, er det minglingen. Mange kvelder er begge deler, og da må begge tallene passe. Du kan filtrere på antall gjester når du søker. Er du usikker på størrelsen, kan du [regne ut hvor stort lokale dere trenger](https://digilist.no/verktoy/kapasitetskalkulator) før du leter.
+Tell gjestene først. Tenk så på hvordan kvelden skal se ut. Skal alle sitte samtidig, er det bordsettingen som teller. Skal folk gå inn og ut og stå i grupper, er det minglingen. Mange kvelder er begge deler, og da må begge tallene passe. Du kan filtrere på antall gjester når du søker. Er du usikker på størrelsen, kan du [regne ut hvor stort lokale dere trenger](https://info.digilist.no/verktoy/kapasitetskalkulator) før du leter.
 
 ## 5. Uteområdet har egne vilkår
 
 Tunet er ofte halve grunnen til å velge en låve. Bruken av uteområdet står på gården før booking.
 
-Les hva som er lov ute, og når. Ett tips: trenger dere telt, bord eller stoler i tillegg, kan det leies som [festutstyr](https://digilist.no/utstyr/festutstyr). Da kan dere bruke tunet slik vilkårene tillater, uten å låne alt fra naboen. Sjekk vilkårene for uteområdet før du bestiller noe, så vet du at det dere leier faktisk kan brukes der.
+Les hva som er lov ute, og når. Ett tips: trenger dere telt, bord eller stoler i tillegg, kan det leies som [festutstyr](https://info.digilist.no/utstyr/festutstyr). Da kan dere bruke tunet slik vilkårene tillater, uten å låne alt fra naboen. Sjekk vilkårene for uteområdet før du bestiller noe, så vet du at det dere leier faktisk kan brukes der.
 
 ## 6. Det som følger med, står på stedet
 
 Hva som er inkludert, står tydelig på hver gård. Det kan være låve, bord og stoler, kjøkken, toaletter, strøm, parkering og uteområde.
 
-Gå gjennom listen før du sammenligner steder. To låver kan se like ut, men gi helt ulike forutsetninger for dagen. Det som følger med, avgjør hva dere selv må ordne, frakte og rydde. Finner du ikke ledig låve den datoen dere vil ha, se på [andre lokaler til leie](https://digilist.no/leie) med de samme spørsmålene.
+Gå gjennom listen før du sammenligner steder. To låver kan se like ut, men gi helt ulike forutsetninger for dagen. Det som følger med, avgjør hva dere selv må ordne, frakte og rydde. Finner du ikke ledig låve den datoen dere vil ha, se på [andre lokaler til leie](https://info.digilist.no/leie) med de samme spørsmålene.
 
 ## 7. Avbestillingsreglene settes av utleier
 
@@ -68,7 +68,7 @@ Les dem før du bekrefter. Er datoen ikke helt spikret, eller er gjestelisten fo
 
 ## Sju svar før du booker låven
 
-Sluttid, støy, alkohol, kapasitet, uteområde, hva som følger med og avbestilling. Alt står på stedet, og sanntidskalenderen viser hvilke helger som er ledige. [Finn ledig låve og les vilkårene før du booker](https://digilist.no/leie/gaard).
+Sluttid, støy, alkohol, kapasitet, uteområde, hva som følger med og avbestilling. Alt står på stedet, og sanntidskalenderen viser hvilke helger som er ledige. [Finn ledig låve og les vilkårene før du booker](https://info.digilist.no/leie/gaard).
 
 ## Ofte stilte spørsmål
 

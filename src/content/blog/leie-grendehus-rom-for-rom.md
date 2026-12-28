@@ -22,7 +22,7 @@ h1InBody: true
 
 Mange grendehus eies av en bygdelagsforening eller stiftelse, og de leies ut med det som står i huset, ikke mer.
 
-Det er det som gjør dem rimelige, og det er også det som gjør at du bør vite hva som står der før du booker. Som vi skrev i [Selskapslokaler: typer, pris og hvordan du velger riktig](https://digilist.no/blogg/selskapslokaler-typer-og-hvordan-velge), får du som regel kjøkken, bord og stoler, men ordner catering og rydding selv. Her går vi gjennom et typisk grendehus som en befaring, fra døren til parkeringsplassen.
+Det er det som gjør dem rimelige, og det er også det som gjør at du bør vite hva som står der før du booker. Som vi skrev i [Selskapslokaler: typer, pris og hvordan du velger riktig](https://info.digilist.no/blogg/selskapslokaler-typer-og-hvordan-velge), får du som regel kjøkken, bord og stoler, men ordner catering og rydding selv. Her går vi gjennom et typisk grendehus som en befaring, fra døren til parkeringsplassen.
 
 ## Inngangen: nøkkel, adkomst og hvem du ringer
 
@@ -36,7 +36,7 @@ Spør utleieren hvordan nøkkelutleveringen foregår, og når du kan komme inn f
 
 Salen er grunnen til at du leier huset. Kapasiteten oppgis ofte i to tall: sittende ved bord og stående. Forskjellen er stor, så spør hvilket tall som gjelder for ditt oppsett.
 
-Bruk [kapasitetskalkulatoren](https://digilist.no/verktoy/kapasitetskalkulator) med lokaltypen grendehus eller foreningslokale for å få et planleggingstall. Det er likevel husets oppgitte kapasitet som gjelder. Se også etter scene, stikkontakter og om det er lov å henge opp pynt på veggene.
+Bruk [kapasitetskalkulatoren](https://info.digilist.no/verktoy/kapasitetskalkulator) med lokaltypen grendehus eller foreningslokale for å få et planleggingstall. Det er likevel husets oppgitte kapasitet som gjelder. Se også etter scene, stikkontakter og om det er lov å henge opp pynt på veggene.
 
 *Bestem om gjestene skal sitte eller stå, og sammenlign med riktig tall.*
 
@@ -44,7 +44,7 @@ Bruk [kapasitetskalkulatoren](https://digilist.no/verktoy/kapasitetskalkulator) 
 
 Åpne skapene. Grendehuskjøkken har ofte servise, gryter og kaffetrakter, men det varierer hvor mye og i hvilken stand. Spør om kjøleskap, oppvaskmaskin og om kjøkkenutstyret er med i leien.
 
-Maten ordner du som regel selv. Vil du slippe å lage den, bør du se på hva [catering](https://digilist.no/tjenester/catering) typisk innebærer, og spørre utleieren om leverandøren får bruke kjøkkenet. Ta med det du vet mangler: kluter, oppvaskmiddel, søppelsekker og noe å servere fra.
+Maten ordner du som regel selv. Vil du slippe å lage den, bør du se på hva [catering](https://info.digilist.no/tjenester/catering) typisk innebærer, og spørre utleieren om leverandøren får bruke kjøkkenet. Ta med det du vet mangler: kluter, oppvaskmiddel, søppelsekker og noe å servere fra.
 
 *Ta bilde av skapene på befaringen, så vet du hva du må ta med.*
 
@@ -60,7 +60,7 @@ Spør om det er trinnfri adkomst fra parkeringen til salen og toalettet. Eldre h
 
 Bordene og stolene står gjerne stablet på et lager. Tell ikke bare om det er nok, men se om de er like og i god stand. Duker følger sjelden med.
 
-Mangler huset noe, lønner det seg å sjekke hva du trenger av [festutstyr](https://digilist.no/utstyr/festutstyr), som telt, bord eller servise, og leie det fra en lokal leverandør. Avtal også hvem som setter alt tilbake, og hvordan lageret skal se ut når du går. Ryddingen er som regel ditt ansvar, og det er ofte den som avgjør om depositumet kommer tilbake.
+Mangler huset noe, lønner det seg å sjekke hva du trenger av [festutstyr](https://info.digilist.no/utstyr/festutstyr), som telt, bord eller servise, og leie det fra en lokal leverandør. Avtal også hvem som setter alt tilbake, og hvordan lageret skal se ut når du går. Ryddingen er som regel ditt ansvar, og det er ofte den som avgjør om depositumet kommer tilbake.
 
 *Fordel ryddingen før festen, og skriv ned hvordan lageret skal se ut.*
 
@@ -74,7 +74,7 @@ Spør om husets leievilkår har regler for støy, musikk ute og parkering langs 
 
 *Les leievilkårene for støy og parkering før du lager programmet.*
 
-Når du har gått gjennom huset, er det lettere å sammenligne prisen med det du faktisk får. [Få et veiledende prisintervall med grendehus eller foreningslokale som lokaltype](https://digilist.no/verktoy/leiepriskalkulator). Det er et estimat, ikke et tilbud.
+Når du har gått gjennom huset, er det lettere å sammenligne prisen med det du faktisk får. [Få et veiledende prisintervall med grendehus eller foreningslokale som lokaltype](https://info.digilist.no/verktoy/leiepriskalkulator). Det er et estimat, ikke et tilbud.
 
 ## Ofte stilte spørsmål
 

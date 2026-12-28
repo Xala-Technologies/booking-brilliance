@@ -69,7 +69,7 @@ Tenk på kvelden når du avtaler. Skal trioen spille rolig under middagen og øk
 
 De fleste band og musikere stiller med eget utstyr til vanlige selskapslokaler, og det står på profilen hva som er inkludert. Trioen i eksemplet har med eget anlegg til innendørs bruk.
 
-Er lokalet stort, eller skal dere være ute, holder det kanskje ikke. Til større lokaler eller utendørs arrangementer kan det være behov for ekstra anlegg. Avklar det i bookingen, ikke på dagen. Trenger dere mer, kan dere [leie lyd og lys](https://digilist.no/utstyr/lyd-og-lys) i tillegg.
+Er lokalet stort, eller skal dere være ute, holder det kanskje ikke. Til større lokaler eller utendørs arrangementer kan det være behov for ekstra anlegg. Avklar det i bookingen, ikke på dagen. Trenger dere mer, kan dere [leie lyd og lys](https://info.digilist.no/utstyr/lyd-og-lys) i tillegg.
 
 Les utstyrsfeltet sammen med prisen. Utstyr kan også dukke opp som et tillegg. Da ser du hele bildet på én gang.
 
@@ -79,13 +79,13 @@ Når besetning, lyd, pris og spilletid passer, sjekker du datoen. Hver musiker o
 
 Les så avbestillingsreglene. De settes av musikeren og står på profilen før du booker. Planer endrer seg, og da er det godt å vite hva som gjelder.
 
-Til slutt kan du lese omtaler fra andre som har booket samme band. De sier noe om det profilen ikke kan vise selv. Mangler festen mer enn musikk, finner du [andre tjenester til festen](https://digilist.no/tjenester) på samme sted.
+Til slutt kan du lese omtaler fra andre som har booket samme band. De sier noe om det profilen ikke kan vise selv. Mangler festen mer enn musikk, finner du [andre tjenester til festen](https://info.digilist.no/tjenester) på samme sted.
 
 <!-- price-block: shared -->
 
 ## Les hele profilen før du booker bandet
 
-Trioen i eksemplet var tenkt, men feltene er de samme på en ekte profil. Les besetning, lydprøver, pris med tillegg, spilletid, utstyr og ledig dato før du bestemmer deg. [Se musikere og band med besetning, lydprøver og pris på profilen](https://digilist.no/tjenester/musiker).
+Trioen i eksemplet var tenkt, men feltene er de samme på en ekte profil. Les besetning, lydprøver, pris med tillegg, spilletid, utstyr og ledig dato før du bestemmer deg. [Se musikere og band med besetning, lydprøver og pris på profilen](https://info.digilist.no/tjenester/musiker).
 
 ## Ofte stilte spørsmål
 

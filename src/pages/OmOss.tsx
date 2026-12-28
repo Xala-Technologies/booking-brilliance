@@ -26,10 +26,10 @@ export default function OmOss() {
         title={t(locale, "about.title")}
         description={t(locale, "about.description")}
         keywords="om digilist, xala technologies, norsk bookingplattform, leverandør bookingsystem, digilist selskap, nesbru"
-        canonical={locale === "en" ? "https://digilist.no/en/om-oss" : "https://digilist.no/om-oss"}
+        canonical={locale === "en" ? "https://info.digilist.no/en/om-oss" : "https://info.digilist.no/om-oss"}
         breadcrumbs={[
-          { name: "Hjem", url: "https://digilist.no/" },
-          { name: "Om oss", url: "https://digilist.no/om-oss" },
+          { name: "Hjem", url: "https://info.digilist.no/" },
+          { name: "Om oss", url: "https://info.digilist.no/om-oss" },
         ]}
         aboutPage
       />

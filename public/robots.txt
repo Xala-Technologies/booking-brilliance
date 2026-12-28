@@ -112,4 +112,4 @@ Allow: /
 User-agent: meta-externalagent
 Allow: /
 
-Sitemap: https://digilist.no/sitemap.xml
+Sitemap: https://info.digilist.no/sitemap.xml

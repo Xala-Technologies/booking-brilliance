@@ -37,10 +37,10 @@ const FAQ = () => {
       <SEO
         title={t(locale, "faqPage.title")}
         description={t(locale, "faqPage.description")}
-        canonical={locale === "en" ? "https://digilist.no/en/faq" : "https://digilist.no/faq"}
+        canonical={locale === "en" ? "https://info.digilist.no/en/faq" : "https://info.digilist.no/faq"}
         breadcrumbs={[
-          { name: "Hjem", url: "https://digilist.no/" },
-          { name: "FAQ", url: "https://digilist.no/faq" },
+          { name: "Hjem", url: "https://info.digilist.no/" },
+          { name: "FAQ", url: "https://info.digilist.no/faq" },
         ]}
         faq={faqForSEO}
       />

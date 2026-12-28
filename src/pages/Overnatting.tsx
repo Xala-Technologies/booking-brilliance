@@ -92,10 +92,10 @@ export default function Overnatting() {
       seoTitle="Overnatting: leie hytte, leilighet eller rom | Digilist"
       seoDescription="Finn og book overnatting i Norge: leie hytte, leilighet eller rom. Se totalpris uten skjulte gebyrer og ledige netter, og book trygt med Vipps. Samlet ett sted."
       keywords="overnatting, leie hytte, leie leilighet, leie rom, korttidsleie, overnatting norge, book overnatting, hytte til leie, leilighet til leie"
-      canonical="https://digilist.no/overnatting"
+      canonical="https://info.digilist.no/overnatting"
       breadcrumbsSeo={[
-        { name: "Hjem", url: "https://digilist.no/" },
-        { name: "Overnatting", url: "https://digilist.no/overnatting" },
+        { name: "Hjem", url: "https://info.digilist.no/" },
+        { name: "Overnatting", url: "https://info.digilist.no/overnatting" },
       ]}
       heroImage="/images/cat/hytte.jpg"
       heroIcon={TreePine}

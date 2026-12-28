@@ -22,7 +22,7 @@ describe("guardrails — each rule exists because it already happened", () => {
 
   it("allows an offered page cited with the full origin", () => {
     expect(
-      rules("Se https://digilist.no/bookingsystem-utleie for detaljer.", {
+      rules("Se https://info.digilist.no/bookingsystem-utleie for detaljer.", {
         allowedPages: ["/bookingsystem-utleie"],
       }),
     ).not.toContain("invented-link");
@@ -76,7 +76,7 @@ describe("inventedLinks", () => {
   });
 
   it("allows a bare origin", () => {
-    expect(inventedLinks("Mer på https://digilist.no")).toEqual([]);
+    expect(inventedLinks("Mer på https://info.digilist.no")).toEqual([]);
   });
 });
 

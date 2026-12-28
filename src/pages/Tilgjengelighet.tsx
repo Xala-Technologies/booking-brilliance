@@ -18,8 +18,8 @@ const Tilgjengelighet = () => {
   const en = locale === "en";
   const doc = legalDoc(ACCESSIBILITY_STATEMENT, locale);
   const url = en
-    ? "https://digilist.no/en/tilgjengelighet"
-    : "https://digilist.no/tilgjengelighet";
+    ? "https://info.digilist.no/en/tilgjengelighet"
+    : "https://info.digilist.no/tilgjengelighet";
 
   return (
     <div className="min-h-screen bg-background">
@@ -30,7 +30,7 @@ const Tilgjengelighet = () => {
         breadcrumbs={[
           {
             name: t(locale, "nav.home"),
-            url: en ? "https://digilist.no/en" : "https://digilist.no/",
+            url: en ? "https://info.digilist.no/en" : "https://info.digilist.no/",
           },
           { name: doc.title, url },
         ]}
