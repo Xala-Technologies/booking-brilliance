@@ -132,7 +132,7 @@ echo -e "${GREEN}✓ Atomically switched current → ${REL}${NC}"
 # previous release must survive to be a rollback target.
 echo -e "${BLUE}[2.55/3] Health-gating the new release...${NC}"
 DEPLOY_HEALTHY=1
-for url in "https://digilist.no/" "https://digilist.no/blogg"; do
+for url in "https://info.digilist.no/" "https://info.digilist.no/blogg"; do
     code=$(curl -s -o /dev/null -m 15 -w "%{http_code}" "$url")
     if [[ "$code" =~ ^2 ]]; then
         echo -e "${GREEN}  ✓ ${url} → HTTP ${code}${NC}"
@@ -166,7 +166,7 @@ if [ -n "${CF_ZONE_ID:-}" ] && [ -n "${CF_API_TOKEN:-}" ]; then
     curl -sS -X POST "https://api.cloudflare.com/client/v4/zones/${CF_ZONE_ID}/purge_cache" \
         -H "Authorization: Bearer ${CF_API_TOKEN}" \
         -H "Content-Type: application/json" \
-        --data '{"files":["https://digilist.no/","https://digilist.no/index.html","https://digilist.no/sitemap.xml"]}' \
+        --data '{"files":["https://info.digilist.no/","https://info.digilist.no/index.html","https://info.digilist.no/sitemap.xml"]}' \
         | grep -q '"success":true' && echo -e "${GREEN}✓ CDN purged${NC}" || echo -e "${YELLOW}⚠ CDN purge failed (non-fatal)${NC}"
 else
     echo -e "${YELLOW}  (CDN purge skipped — set CF_ZONE_ID + CF_API_TOKEN in .env.local to enable)${NC}"
@@ -352,7 +352,7 @@ fi
 echo -e "${BLUE}[3/3] Verifying deployment...${NC}"
 
 # Test if site is accessible
-HTTP_CODE=$(curl -s -o /dev/null -w "%{http_code}" https://digilist.no)
+HTTP_CODE=$(curl -s -o /dev/null -w "%{http_code}" https://info.digilist.no/)
 
 if [ "$HTTP_CODE" = "200" ]; then
     echo -e "${GREEN}✓ Site is live and responding${NC}"

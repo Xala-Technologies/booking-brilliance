@@ -106,7 +106,7 @@ check() {
 check api        http://127.0.0.1:3001/api/health   digilist-api.service
 # Public static/proxy surfaces served by nginx → restart nginx if THEY fail
 # (a static-file or config problem escalates instead — nginx restart won't fix).
-check web        https://digilist.no/               nginx.service
+check web        https://info.digilist.no/          nginx.service
 check app        https://app.digilist.no/           nginx.service
 check status     https://status.digilist.no/        nginx.service
 check docs       https://docs.digilist.no/          nginx.service
