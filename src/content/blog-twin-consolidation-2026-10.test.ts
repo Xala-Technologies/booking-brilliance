@@ -54,7 +54,7 @@ describe("blog twin consolidation: nginx 301s are a single hop each", () => {
   /** The `return 301 https://info.digilist.no<path>;` inside an exact-match `location = <path> { ... }` block. */
   function nginxTarget(path: string): string | null {
     const re = new RegExp(
-      `location\\s*=\\s*${path.replace(/[.*+?^${}()|[\\]\\\\]/g, "\\$&")}\\s*\\{\\s*return\\s+301\\s+https://digilist\\.no(/[^;\\s]*)\\s*;`,
+      `location\\s*=\\s*${path.replace(/[.*+?^${}()|[\\]\\\\]/g, "\\$&")}\\s*\\{\\s*return\\s+301\\s+https://info\\.digilist\\.no(/[^;\\s]*)\\s*;`,
     );
     return NGINX_CONF.match(re)?.[1] ?? null;
   }

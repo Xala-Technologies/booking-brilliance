@@ -11,7 +11,7 @@ import { describe, expect, it } from "vitest";
 /** The same rule the component applies, extracted so it can be tested. */
 function selfCanonical(canonical: string, locale: "nb" | "en"): string {
   return locale === "en" && !canonical.includes("/en")
-    ? canonical.replace(/^https:\/\/digilist\.no/, "https://info.digilist.no/en").replace(/\/en\/$/, "/en")
+    ? canonical.replace(/^https:\/\/info\.digilist\.no/, "https://info.digilist.no/en").replace(/\/en\/$/, "/en")
     : canonical;
 }
 

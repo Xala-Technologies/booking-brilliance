@@ -139,7 +139,7 @@ const SEO = ({
     // components.
     const selfCanonical =
       locale === "en" && !canonical.includes("/en")
-        ? canonical.replace(/^https:\/\/digilist\.no/, "https://info.digilist.no/en").replace(/\/en\/$/, "/en")
+        ? canonical.replace(/^https:\/\/info\.digilist\.no/, "https://info.digilist.no/en").replace(/\/en\/$/, "/en")
         : canonical;
     linkEl.setAttribute("href", selfCanonical);
     setMeta("og:url", selfCanonical, true);
