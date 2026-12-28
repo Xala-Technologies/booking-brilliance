@@ -39,7 +39,7 @@ nano /etc/nginx/sites-enabled/digilist-apps.conf
 nginx -t && nginx -s reload
 
 # 6. Verify
-curl https://digilist.no/api/health
+curl https://info.digilist.no/api/health
 # → {"ok":true,"uptime":...,"anthropicConfigured":true,"resendConfigured":true}
 ```
 

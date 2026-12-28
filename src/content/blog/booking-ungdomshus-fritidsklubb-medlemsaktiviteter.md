@@ -98,4 +98,4 @@ Digilist er et bookingsystem som passer for ungdomshus, fritidsklubber og andre 
 
 Vil du se hvordan et bookingsystem for ungdomshus fungerer i praksis for din fritidsklubb?
 
-**[Book en demo med Digilist](https://www.digilist.no/demo)**, vi viser deg hvordan lokalbooking, medlemstilgang og kalenderadministrasjon fungerer sammen for ungdomshus og fritidssentre.
+**[Book en demo med Digilist](https://info.digilist.no/demo)**, vi viser deg hvordan lokalbooking, medlemstilgang og kalenderadministrasjon fungerer sammen for ungdomshus og fritidssentre.

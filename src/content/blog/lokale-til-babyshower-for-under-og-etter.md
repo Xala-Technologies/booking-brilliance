@@ -37,9 +37,9 @@ Sjekk også om det finnes et kjøkken eller en tekjøkkenkrok med vannkoker og k
 
 ## Før: hva som er med i leien, og hva du må ordne selv
 
-Grunnleien dekker sjelden alt. Rengjøring, bemanning, lyd og bilde, catering og depositum kommer ofte i tillegg. Spør hva som er med, og be om totalprisen skriftlig. Et anslag fra [leiepriskalkulatoren](https://digilist.no/verktoy/leiepriskalkulator) er et estimat, ikke et tilbud.
+Grunnleien dekker sjelden alt. Rengjøring, bemanning, lyd og bilde, catering og depositum kommer ofte i tillegg. Spør hva som er med, og be om totalprisen skriftlig. Et anslag fra [leiepriskalkulatoren](https://info.digilist.no/verktoy/leiepriskalkulator) er et estimat, ikke et tilbud.
 
-Trenger dere ekstra bord, stoler eller servise, kan du se på [festutstyr](https://digilist.no/utstyr/festutstyr). Skal noen andre lage maten, finner du [catering](https://digilist.no/tjenester/catering) her.
+Trenger dere ekstra bord, stoler eller servise, kan du se på [festutstyr](https://info.digilist.no/utstyr/festutstyr). Skal noen andre lage maten, finner du [catering](https://info.digilist.no/tjenester/catering) her.
 
 <!-- price-block: shared -->
 
@@ -61,7 +61,7 @@ Avtal skriftlig hvem som rydder, og når lokalet skal være tomt. Spør om rengj
 
 Avklar også hvordan nøkkelen leveres tilbake, og hvem som går en siste runde før dere låser. Da slipper dere uenighet om depositumet etterpå.
 
-[Regn ut omtrent hvor stort lokale dere trenger, med mingling som oppsett.](https://digilist.no/verktoy/kapasitetskalkulator)
+[Regn ut omtrent hvor stort lokale dere trenger, med mingling som oppsett.](https://info.digilist.no/verktoy/kapasitetskalkulator)
 
 ## Ofte stilte spørsmål
 

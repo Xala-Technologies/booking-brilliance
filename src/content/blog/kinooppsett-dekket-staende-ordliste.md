@@ -65,7 +65,7 @@ Spør om bordene står fast eller kan flyttes. Faste bord låser oppsettet, og d
 
 ## Plenumssal og grupperom: flere rom i samme hus
 
-Plenumssal er det største rommet, der alle samles til felles program. Grupperom er mindre rom ved siden av, der deltakerne deler seg i mindre grupper. Begge ordene dukker ofte opp når du ser på [konferanselokaler](https://digilist.no/leie/konferanselokale).
+Plenumssal er det største rommet, der alle samles til felles program. Grupperom er mindre rom ved siden av, der deltakerne deler seg i mindre grupper. Begge ordene dukker ofte opp når du ser på [konferanselokaler](https://info.digilist.no/leie/konferanselokale).
 
 Kapasiteten kan da være oppgitt per rom eller for huset samlet, og det er stor forskjell på de to. Spør om tallet gjelder plenumssalen alene, hvert grupperom, eller alle rommene til sammen.
 
@@ -83,9 +83,9 @@ Spør hva maks er for hele lokalet, og hvilket oppsett det tallet gjelder.
 
 Ordene over gjør spørsmålet ditt mer presist. I stedet for å spørre hvor mange det er plass til, kan du spørre om tre ting. Hvilket oppsett gjelder det oppgitte tallet? Hva er maks for hele lokalet? Og er det plass til scene og buffé i tillegg?
 
-Det gjelder enten du ser på et lite lokale eller på [kulturhus](https://digilist.no/leie/kulturhus) og storsaler til store arrangementer. Jo større salen er, jo mer betyr oppsettet for tallet.
+Det gjelder enten du ser på et lite lokale eller på [kulturhus](https://info.digilist.no/leie/kulturhus) og storsaler til store arrangementer. Jo større salen er, jo mer betyr oppsettet for tallet.
 
-Regn ut arealet først, så vet du hva du skal spørre etter. [Regn ut hvor stort lokale du trenger](https://digilist.no/verktoy/kapasitetskalkulator).
+Regn ut arealet først, så vet du hva du skal spørre etter. [Regn ut hvor stort lokale du trenger](https://info.digilist.no/verktoy/kapasitetskalkulator).
 
 ## Ofte stilte spørsmål
 

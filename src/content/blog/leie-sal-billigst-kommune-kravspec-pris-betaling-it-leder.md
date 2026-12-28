@@ -69,4 +69,4 @@ Får du disse punktene inn i kravspecen, blir prisen leietakeren ser aldri et ti
 
 ## Vil du se hvordan det ser ut i praksis?
 
-Digilist håndterer differensiert prising, prisregulativ, sesongavtaler og betalingsflyt i ett system, med ID-porten og økonomiintegrasjon fra start. [Book en demo](https://digilist.no/demo), så viser vi hvordan billigste ledige sal beregnes riktig for hver brukertype i sanntid.
+Digilist håndterer differensiert prising, prisregulativ, sesongavtaler og betalingsflyt i ett system, med ID-porten og økonomiintegrasjon fra start. [Book en demo](https://info.digilist.no/demo), så viser vi hvordan billigste ledige sal beregnes riktig for hver brukertype i sanntid.

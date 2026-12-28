@@ -13,7 +13,7 @@
 //   NOTIFY_CC           default: info@xala.no,hamid@xala.no
 //   MAIL_FROM           default: "Digilist <onboarding@resend.dev>"
 //   PORT                default: 3001
-//   ALLOWED_ORIGIN      default: https://digilist.no  (only used if a
+//   ALLOWED_ORIGIN      default: https://info.digilist.no  (only used if a
 //                       request crosses origins — same-origin via nginx
 //                       is the expected path)
 //
@@ -58,7 +58,7 @@ loadEnv();
 const PORT = Number(process.env.PORT || 3001);
 const ANTHROPIC_API_KEY = process.env.ANTHROPIC_API_KEY || "";
 const RESEND_API_KEY = process.env.RESEND_API_KEY || "";
-const ALLOWED_ORIGIN = process.env.ALLOWED_ORIGIN || "https://digilist.no";
+const ALLOWED_ORIGIN = process.env.ALLOWED_ORIGIN || "https://info.digilist.no";
 const NOTIFY_TO = process.env.NOTIFY_TO || "admin@digilist.no";
 const NOTIFY_CC = (process.env.NOTIFY_CC || "info@xala.no,hamid@xala.no")
   .split(",")
@@ -1398,7 +1398,7 @@ const TOOL_REGISTRY = {
         properties: {
           url: {
             type: "string",
-            description: "Full URL inkludert protokoll, f.eks. https://digilist.no/transparens",
+            description: "Full URL inkludert protokoll, f.eks. https://info.digilist.no/transparens",
           },
           mode: {
             type: "string",
@@ -1546,7 +1546,7 @@ const TOOL_REGISTRY = {
           return JSON.stringify({ count: filtered.length, posts: filtered.slice(0, 30) });
         }
         // Fallback — fetch sitemap and extract blog URLs
-        const r = await fetch("https://digilist.no/sitemap.xml");
+        const r = await fetch("https://info.digilist.no/sitemap.xml");
         const xml = await r.text();
         const urls = Array.from(xml.matchAll(/<loc>([^<]*)<\/loc>/g))
           .map((m) => m[1])

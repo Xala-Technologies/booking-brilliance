@@ -49,4 +49,4 @@ I Digilists veiviser for nye utleieobjekter velger dere en type fra listen (sels
 
 ## Publiser spesiallokalet deres, uansett hvor uvanlig det er
 
-Et lokale ingen finner blir aldri booket, uansett hvor unikt eller atmosfærisk det er. Digilist krever ikke at et lokale passer en standardkategori for å bli søkbart, bare en beskrivelse, noen bilder og en pris. [Book en demo](https://digilist.no/demo) og se hvordan teaterscenen, kjelleren eller industrilokalet deres kan bli det leietakere faktisk leter etter.
+Et lokale ingen finner blir aldri booket, uansett hvor unikt eller atmosfærisk det er. Digilist krever ikke at et lokale passer en standardkategori for å bli søkbart, bare en beskrivelse, noen bilder og en pris. [Book en demo](https://info.digilist.no/demo) og se hvordan teaterscenen, kjelleren eller industrilokalet deres kan bli det leietakere faktisk leter etter.

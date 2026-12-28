@@ -21,10 +21,10 @@ const BookDemo = () => {
       <SEO
         title={t(locale, "bookDemo.title")}
         description={t(locale, "bookDemo.description")}
-        canonical={en ? "https://digilist.no/en/book-demo" : "https://digilist.no/book-demo"}
+        canonical={en ? "https://info.digilist.no/en/book-demo" : "https://info.digilist.no/book-demo"}
         breadcrumbs={[
-          { name: t(locale, "nav.home"), url: en ? "https://digilist.no/en" : "https://digilist.no/" },
-          { name: t(locale, "bookDemo.crumb"), url: en ? "https://digilist.no/en/book-demo" : "https://digilist.no/book-demo" },
+          { name: t(locale, "nav.home"), url: en ? "https://info.digilist.no/en" : "https://info.digilist.no/" },
+          { name: t(locale, "bookDemo.crumb"), url: en ? "https://info.digilist.no/en/book-demo" : "https://info.digilist.no/book-demo" },
         ]}
       />
       <ProgressRail />

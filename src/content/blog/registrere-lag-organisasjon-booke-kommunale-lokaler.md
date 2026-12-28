@@ -110,4 +110,4 @@ Registrering av idrettslag og frivillige organisasjoner i Digilist er bygget for
 
 Vil du se hvordan registrering og lagadministrasjon fungerer for din organisasjon?
 
-**[Book en demo](https://digilist.no/demo)**, vi viser deg registreringsflyten og hvordan lagkoordinatoren gir medlemmene akkurat den tilgangen de trenger.
+**[Book en demo](https://info.digilist.no/demo)**, vi viser deg registreringsflyten og hvordan lagkoordinatoren gir medlemmene akkurat den tilgangen de trenger.

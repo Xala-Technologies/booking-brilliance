@@ -77,4 +77,4 @@ En dokumentert gjennomgang gjør at revisjon og innbyggere finner et regulativ s
 
 ## Vil du se prisberegningen automatisert?
 
-Digilist gjør prisregulativet til regler bookingsystemet håndhever selv, med full logg for hver beslutning. [Book en demo](https://digilist.no/demo) og se hvordan riktig sats, rabatt og gebyr beregnes automatisk fra første booking.
+Digilist gjør prisregulativet til regler bookingsystemet håndhever selv, med full logg for hver beslutning. [Book en demo](https://info.digilist.no/demo) og se hvordan riktig sats, rabatt og gebyr beregnes automatisk fra første booking.

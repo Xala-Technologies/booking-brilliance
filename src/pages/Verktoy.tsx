@@ -36,11 +36,11 @@ export default function Verktoy() {
         title={t(locale, "tools.title")}
         description={t(locale, "tools.description")}
         keywords={t(locale, "tools.keywords")}
-        canonical={en ? "https://digilist.no/en/verktoy" : "https://digilist.no/verktoy"}
+        canonical={en ? "https://info.digilist.no/en/verktoy" : "https://info.digilist.no/verktoy"}
         faq={FAQ}
         breadcrumbs={[
-          { name: t(locale, "nav.home"), url: en ? "https://digilist.no/en" : "https://digilist.no/" },
-          { name: t(locale, "tools.crumb"), url: en ? "https://digilist.no/en/verktoy" : "https://digilist.no/verktoy" },
+          { name: t(locale, "nav.home"), url: en ? "https://info.digilist.no/en" : "https://info.digilist.no/" },
+          { name: t(locale, "tools.crumb"), url: en ? "https://info.digilist.no/en/verktoy" : "https://info.digilist.no/verktoy" },
         ]}
       />
       <Navbar />

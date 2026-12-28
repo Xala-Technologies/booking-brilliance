@@ -39,13 +39,13 @@ const LokalerTilLeie = () => {
         title={c.metaTitle}
         description={c.metaDescription}
         keywords={c.keywords}
-        canonical={en ? "https://digilist.no/en/lokaler-til-leie" : "https://digilist.no/lokaler-til-leie"}
-        ogImage="https://digilist.no/og-image.png"
+        canonical={en ? "https://info.digilist.no/en/lokaler-til-leie" : "https://info.digilist.no/lokaler-til-leie"}
+        ogImage="https://info.digilist.no/og-image.png"
         ogType="article"
         faq={c.faq}
         breadcrumbs={[
-          { name: "Hjem", url: "https://digilist.no/" },
-          { name: "Lokaler til leie", url: "https://digilist.no/lokaler-til-leie" },
+          { name: "Hjem", url: "https://info.digilist.no/" },
+          { name: "Lokaler til leie", url: "https://info.digilist.no/lokaler-til-leie" },
         ]}
         howTo={{
           name: "Slik finner og velger du et lokale til leie",

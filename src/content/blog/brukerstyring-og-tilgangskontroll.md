@@ -68,4 +68,4 @@ Digilist løser dette ved å knytte tilgang til brukertype og rolle fra registre
 
 ## Kom i gang
 
-Enten du representerer en kommune som skal sette opp roller for saksbehandlere og driftsledere, et lag som trenger å gi flere medlemmer tilgang til å booke, eller en bedrift som må styre hvem som har fullmakt til å bekrefte en reservasjon – brukerstyringen i Digilist er bygget for at hver brukertype får nøyaktig den tilgangen den trenger, verken mer eller mindre. [Prøv Digilist](https://digilist.no) og sett opp brukere og roller for din organisasjon.
+Enten du representerer en kommune som skal sette opp roller for saksbehandlere og driftsledere, et lag som trenger å gi flere medlemmer tilgang til å booke, eller en bedrift som må styre hvem som har fullmakt til å bekrefte en reservasjon – brukerstyringen i Digilist er bygget for at hver brukertype får nøyaktig den tilgangen den trenger, verken mer eller mindre. [Prøv Digilist](https://info.digilist.no) og sett opp brukere og roller for din organisasjon.

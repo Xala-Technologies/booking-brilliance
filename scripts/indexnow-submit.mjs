@@ -7,7 +7,7 @@
 //   node scripts/indexnow-submit.mjs                      # submit the default set
 //   node scripts/indexnow-submit.mjs /leie/x /leie/y ...  # submit specific paths/URLs
 //
-// The key must be live at https://digilist.no/<key>.txt (see public/<key>.txt).
+// The key must be live at https://info.digilist.no/<key>.txt (see public/<key>.txt).
 
 const HOST = "digilist.no";
 const KEY = "dc2ea58a7799d809546d82cd7cb19f61";

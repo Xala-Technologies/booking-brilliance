@@ -178,7 +178,7 @@ Digilist skiller seg fra andre bookingsystemer ved:
 
 ## 10. Transparens og kvalitetsrapport
 
-Digilist publiserer en live kvalitetsrapport på https://digilist.no/transparens. Siden viser scrubbede roll-up-scores fra automatiske skanninger som kjøres minst hver 15. minutt for oppetid og daglig for hele økosystemet:
+Digilist publiserer en live kvalitetsrapport på https://info.digilist.no/transparens. Siden viser scrubbede roll-up-scores fra automatiske skanninger som kjøres minst hver 15. minutt for oppetid og daglig for hele økosystemet:
 
 - **Oppetid & SSL:** HTTP-status, responstid, sertifikat-utløp (tls.connect).
 - **SEO:** titler, descriptions, canonical, OG/Twitter, JSON-LD, duplikater, ødelagte interne lenker.
@@ -190,13 +190,13 @@ Scoring: 100 minus vektsum av funn (error=18, warn=6, info=1), klemt til [0, 100
 
 ## 11. Kontakt og lenker
 
-- **Demo:** https://digilist.no/#kontakt
+- **Demo:** https://info.digilist.no/#kontakt
 - **Plattform:** https://app.digilist.no
 - **Salg:** kontakt@digilist.no
 - **Telefon:** +47 96 66 50 01
-- **Transparens (live kvalitetsrapport):** https://digilist.no/transparens
-- **Personvern:** https://digilist.no/personvern
-- **Salgsvilkår:** https://digilist.no/salgsvilkar
-- **Cookies:** https://digilist.no/cookies
+- **Transparens (live kvalitetsrapport):** https://info.digilist.no/transparens
+- **Personvern:** https://info.digilist.no/personvern
+- **Salgsvilkår:** https://info.digilist.no/salgsvilkar
+- **Cookies:** https://info.digilist.no/cookies
 
 Sist oppdatert: 2026-05-15.

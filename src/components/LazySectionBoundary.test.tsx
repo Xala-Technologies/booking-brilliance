@@ -7,7 +7,7 @@ import LazySectionBoundary from "./LazySectionBoundary";
 (globalThis as { IS_REACT_ACT_ENVIRONMENT?: boolean }).IS_REACT_ACT_ENVIRONMENT = true;
 
 /**
- * geoqa #291 (run_1787135986789_narvik-desktop-browse-92, https://digilist.no):
+ * geoqa #291 (run_1787135986789_narvik-desktop-browse-92, https://info.digilist.no):
  * a below-the-fold homepage chunk failed to fetch, the rejection reached the
  * root uncaught, and React unmounted everything — the "has navigation" check
  * saw no visible nav, the page had 0 links, and the screenshot was blank.

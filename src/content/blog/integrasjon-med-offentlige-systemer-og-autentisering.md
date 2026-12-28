@@ -91,4 +91,4 @@ Integrasjonene er dokumenterte, testede og i produksjon hos norske kommuner i da
 
 Vil du se hvordan Digilist kobler seg til kommunens ID-porten-klient og Microsoft 365-miljø i praksis? Book en demo med vår integrasjonsekspert. Vi gjennomgår den tekniske arkitekturen, viser deg revisjonsloggen live og svarer på spørsmål om sikkerhetsmodell og databehandleravtale.
 
-[Book demo →](https://digilist.no/demo)
+[Book demo →](https://info.digilist.no/demo)

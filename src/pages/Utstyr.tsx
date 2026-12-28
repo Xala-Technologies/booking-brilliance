@@ -92,10 +92,10 @@ export default function Utstyr() {
       seoTitle="Leie utstyr: festutstyr, verktøy, lyd og lys | Digilist"
       seoDescription="Leie utstyr på ett sted: festutstyr og telt, verktøy og maskiner, lyd og lys. Se pris per dag, depositum og ledighet, og book med Vipps. Henting eller levering."
       keywords="leie utstyr, leie festutstyr, leie telt, leie verktøy, leie maskiner, leie minigraver, leie lydanlegg, utstyr til leie, book utstyr"
-      canonical="https://digilist.no/utstyr"
+      canonical="https://info.digilist.no/utstyr"
       breadcrumbsSeo={[
-        { name: "Hjem", url: "https://digilist.no/" },
-        { name: "Utstyr", url: "https://digilist.no/utstyr" },
+        { name: "Hjem", url: "https://info.digilist.no/" },
+        { name: "Utstyr", url: "https://info.digilist.no/utstyr" },
       ]}
       heroImage="/images/cat/festutstyr.jpg"
       heroIcon={PartyPopper}

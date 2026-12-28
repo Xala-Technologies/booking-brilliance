@@ -24,12 +24,12 @@ const InnebygdBooking = () => {
         title={c.metaTitle}
         description={c.metaDescription}
         keywords={c.keywords}
-        canonical="https://digilist.no/innebygd-booking"
-        ogImage="https://digilist.no/images/blog/innebygd-booking.webp"
+        canonical="https://info.digilist.no/innebygd-booking"
+        ogImage="https://info.digilist.no/images/blog/innebygd-booking.webp"
         faq={c.faq}
         breadcrumbs={[
-          { name: "Hjem", url: "https://digilist.no/" },
-          { name: "Innebygd booking", url: "https://digilist.no/innebygd-booking" },
+          { name: "Hjem", url: "https://info.digilist.no/" },
+          { name: "Innebygd booking", url: "https://info.digilist.no/innebygd-booking" },
         ]}
       />
       <Navbar />

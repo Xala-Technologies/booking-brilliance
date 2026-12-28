@@ -63,7 +63,7 @@ Som privatperson eller bedriftsrepresentant bekrefter du bookingen med vanlig in
 
 ## Kom i gang
 
-Enten du planlegger en bursdag, et jubileum eller julebordet for hele avdelingen, handler det om det samme: se hva som faktisk er ledig, sammenlign pris, og book uten å vente på svar per e-post. [Prøv Digilist](https://digilist.no) og finn lokale til neste private fest eller bedriftsarrangement.
+Enten du planlegger en bursdag, et jubileum eller julebordet for hele avdelingen, handler det om det samme: se hva som faktisk er ledig, sammenlign pris, og book uten å vente på svar per e-post. [Prøv Digilist](https://info.digilist.no) og finn lokale til neste private fest eller bedriftsarrangement.
 
 ## Vanlige spørsmål
 

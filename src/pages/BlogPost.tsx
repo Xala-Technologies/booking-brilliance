@@ -71,7 +71,7 @@ const BlogPost = () => {
   const locale = localeFromPath(useLocation().pathname);
   if (!post) return <Navigate to={locale === "en" ? "/en/blogg" : "/blogg"} replace />;
 
-  const url = `https://digilist.no${blogPath(post.slug, post.lang === "en" ? "en" : "nb")}`;
+  const url = `https://info.digilist.no${blogPath(post.slug, post.lang === "en" ? "en" : "nb")}`;
   // Related posts stay in the reader's language — an English article should
   // not recommend three Norwegian ones.
   const related = postsForLocale(post?.lang === "en" ? "en" : "nb")
@@ -191,12 +191,12 @@ const BlogPost = () => {
           post.cover
             ? post.cover.startsWith("http")
               ? post.cover
-              : `https://digilist.no${post.cover}`
-            : "https://digilist.no/og-image.png"
+              : `https://info.digilist.no${post.cover}`
+            : "https://info.digilist.no/og-image.png"
         }
         breadcrumbs={[
-          { name: "Hjem", url: "https://digilist.no/" },
-          { name: "Blogg", url: "https://digilist.no/blogg" },
+          { name: "Hjem", url: "https://info.digilist.no/" },
+          { name: "Blogg", url: "https://info.digilist.no/blogg" },
           { name: post.title, url },
         ]}
         article={{

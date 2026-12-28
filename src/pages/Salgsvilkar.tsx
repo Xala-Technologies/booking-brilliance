@@ -17,8 +17,8 @@ const Salgsvilkar = () => {
   const en = locale === "en";
   const doc = legalDoc(TERMS_OF_SALE, locale);
   const url = en
-    ? "https://digilist.no/en/salgsvilkar"
-    : "https://digilist.no/salgsvilkar";
+    ? "https://info.digilist.no/en/salgsvilkar"
+    : "https://info.digilist.no/salgsvilkar";
 
   return (
     <div className="min-h-screen bg-background">
@@ -29,7 +29,7 @@ const Salgsvilkar = () => {
         breadcrumbs={[
           {
             name: t(locale, "nav.home"),
-            url: en ? "https://digilist.no/en" : "https://digilist.no/",
+            url: en ? "https://info.digilist.no/en" : "https://info.digilist.no/",
           },
           { name: doc.title, url },
         ]}

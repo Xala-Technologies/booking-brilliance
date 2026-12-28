@@ -36,12 +36,12 @@ const Kanaler = () => {
         title={c.metaTitle}
         description={c.metaDescription}
         keywords={c.keywords}
-        canonical={en ? "https://digilist.no/en/kanaler" : "https://digilist.no/kanaler"}
-        ogImage="https://digilist.no/og-image.png"
+        canonical={en ? "https://info.digilist.no/en/kanaler" : "https://info.digilist.no/kanaler"}
+        ogImage="https://info.digilist.no/og-image.png"
         faq={c.faq}
         breadcrumbs={[
-          { name: "Hjem", url: "https://digilist.no/" },
-          { name: "Kanaler & synk", url: "https://digilist.no/kanaler" },
+          { name: "Hjem", url: "https://info.digilist.no/" },
+          { name: "Kanaler & synk", url: "https://info.digilist.no/kanaler" },
         ]}
       />
       <ProgressRail />

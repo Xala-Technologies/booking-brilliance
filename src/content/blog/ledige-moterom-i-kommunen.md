@@ -135,4 +135,4 @@ Ja. Fra Mine side åpner du bookingen og velger endre eller avbestill. Du ser hv
 
 ## Se hvordan portalen ser ut hos din kommune
 
-Vil kommunen din samle alle møterom i ett søk, med sanntids ledighet, områdefilter og Mine side for innbyggerne? [Book en demo](https://digilist.no/demo) av Digilist, så viser vi hvordan innbyggerne finner og booker rom uten en eneste telefonrunde.
+Vil kommunen din samle alle møterom i ett søk, med sanntids ledighet, områdefilter og Mine side for innbyggerne? [Book en demo](https://info.digilist.no/demo) av Digilist, så viser vi hvordan innbyggerne finner og booker rom uten en eneste telefonrunde.

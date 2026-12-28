@@ -58,12 +58,12 @@ export default function LeieprisKalkulator() {
         title={t(locale, "price.title")}
         description={t(locale, "price.description")}
         keywords={t(locale, "price.keywords")}
-        canonical={en ? "https://digilist.no/en/verktoy/leiepriskalkulator" : "https://digilist.no/verktoy/leiepriskalkulator"}
+        canonical={en ? "https://info.digilist.no/en/verktoy/leiepriskalkulator" : "https://info.digilist.no/verktoy/leiepriskalkulator"}
         faq={FAQ}
         breadcrumbs={[
-          { name: "Hjem", url: "https://digilist.no/" },
-          { name: "Verktøy", url: "https://digilist.no/verktoy" },
-          { name: "Leiepriskalkulator", url: "https://digilist.no/verktoy/leiepriskalkulator" },
+          { name: "Hjem", url: "https://info.digilist.no/" },
+          { name: "Verktøy", url: "https://info.digilist.no/verktoy" },
+          { name: "Leiepriskalkulator", url: "https://info.digilist.no/verktoy/leiepriskalkulator" },
         ]}
       />
       <Navbar />

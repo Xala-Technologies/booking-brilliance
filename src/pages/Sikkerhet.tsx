@@ -29,12 +29,12 @@ const Sikkerhet = () => {
         title={c.metaTitle}
         description={c.metaDescription}
         keywords={c.keywords}
-        canonical={en ? "https://digilist.no/en/sikkerhet" : "https://digilist.no/sikkerhet"}
-        ogImage="https://digilist.no/og-image.png"
+        canonical={en ? "https://info.digilist.no/en/sikkerhet" : "https://info.digilist.no/sikkerhet"}
+        ogImage="https://info.digilist.no/og-image.png"
         faq={c.faq}
         breadcrumbs={[
-          { name: "Hjem", url: "https://digilist.no/" },
-          { name: "Sikkerhet og personvern", url: "https://digilist.no/sikkerhet" },
+          { name: "Hjem", url: "https://info.digilist.no/" },
+          { name: "Sikkerhet og personvern", url: "https://info.digilist.no/sikkerhet" },
         ]}
       />
       <ProgressRail />

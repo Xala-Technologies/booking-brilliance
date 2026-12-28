@@ -92,10 +92,10 @@ export default function Arrangementer() {
       seoTitle="Arrangementer: billetter til konsert og teater | Digilist"
       seoDescription="Finn arrangementer nær deg og kjøp billetter til konsert, teater og festival. Betal med Vipps, få QR-billett på mobilen, og bruk rabattkode og gavekort."
       keywords="arrangementer, kjøp billetter, konsertbilletter, teaterbilletter, festivalbilletter, billetter nær meg, billett vipps, arrangement billetter"
-      canonical="https://digilist.no/arrangementer"
+      canonical="https://info.digilist.no/arrangementer"
       breadcrumbsSeo={[
-        { name: "Hjem", url: "https://digilist.no/" },
-        { name: "Arrangementer", url: "https://digilist.no/arrangementer" },
+        { name: "Hjem", url: "https://info.digilist.no/" },
+        { name: "Arrangementer", url: "https://info.digilist.no/arrangementer" },
       ]}
       heroImage="/images/cat/konsert.jpg"
       heroIcon={Music}

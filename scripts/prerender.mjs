@@ -131,7 +131,7 @@ function injectBody(html, body) {
 }
 const CONTENT_DIR = join(__dirname, "..", "src", "content", "blog");
 const FAQ_FILE = join(__dirname, "..", "src", "content", "faq.ts");
-const BASE_URL = "https://digilist.no";
+const BASE_URL = "https://info.digilist.no";
 const OG_IMAGE = `${BASE_URL}/og-image.png`;
 
 // Parse FAQ_CATEGORIES from src/content/faq.ts so the prerender + sitemap +
@@ -2254,7 +2254,7 @@ const ROUTES = [
       { q: "How do I rent out venues with a real-time calendar?", a: "You add the venue with its free times, price and any extras. People see immediately what is free, booked and blocked, and book the date they need. The calendar updates without a refresh, and double booking is prevented automatically because everyone sees the same live status." },
       { q: "Can I take payment online?", a: "Yes. The person renting can pay at the point of booking by card or with Vipps, the Norwegian payment app. You can set prices that vary by day of the week, season and capacity, and add extras such as cleaning, equipment or staffing as separate lines in the price." },
       { q: "What does a booking system for venue rental cost?", a: "The price depends on the number of venues, booking volume and integrations. Digilist offers a free demo and a quote suited to your needs. For the person renting it is free to search, compare and book. They pay only the rental price to the operator." },
-      { q: "Is this for private operators, or only for municipalities?", a: "This page is for private operators of venues. Municipalities use the booking system for municipalities (https://digilist.no/bookingsystem-kommune). Same product family, different landing page." },
+      { q: "Is this for private operators, or only for municipalities?", a: "This page is for private operators of venues. Municipalities use the booking system for municipalities (https://info.digilist.no/bookingsystem-kommune). Same product family, different landing page." },
       { q: "How does my venue get more visibility?", a: "Your venue becomes searchable by venue type, location and facilities, so people looking for exactly that kind of space find you. A real-time calendar and direct booking lower the barrier to an interested visitor actually completing the booking." },
       { q: "Is this a booking system for equipment and storage, or for venues?", a: "For venues. Systems for trailers, tools and storage are a different job. Digilist handles function rooms, meeting rooms, farms and halls, with a calendar people can book." },
       { q: "What is the difference between a booking system and a rental system?", a: "Booking is the calendar and the checkout. A rental system also handles price, extras, confirmation and reporting. Digilist does both for venues." },
@@ -3313,7 +3313,7 @@ async function main() {
     }
     const corpusLines = ["", "---", "", "## 11. FAQ-korpus (auto-generert)", ""];
     corpusLines.push(
-      `Denne seksjonen er auto-generert fra src/content/faq.ts og brukes som RAG-korpus for Digilist-chatboten. ${allFAQ.length} spørsmål og svar er publisert på https://digilist.no/faq.`,
+      `Denne seksjonen er auto-generert fra src/content/faq.ts og brukes som RAG-korpus for Digilist-chatboten. ${allFAQ.length} spørsmål og svar er publisert på https://info.digilist.no/faq.`,
       "",
     );
     for (const cat of faqCategories) {

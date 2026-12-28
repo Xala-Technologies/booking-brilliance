@@ -57,4 +57,4 @@ I Digilist legges hvert yoga- og wellness-studio inn som en egen bookbar ressurs
 
 ## Gjør yoga- og wellness-lokalene dine bookbare
 
-Et yoga- eller wellness-studio som bare kan bookes via telefon eller en fast liste, mister drop-in-deltakere, faste instruktører og helgeworkshops til lokaler der de kan se ledig tid og booke selv. Digilist gjør hvert rom til en egen bookbar ressurs med sanntidskalender, seriebooking for faste klasser og differensiert pris per bruksmønster. [Book en demo](https://digilist.no/demo) og se hvordan studio- og klasseromlokalene dine kan fylles av drop-in, faste klasser og helgeworkshops, uten en eneste telefonrunde.
+Et yoga- eller wellness-studio som bare kan bookes via telefon eller en fast liste, mister drop-in-deltakere, faste instruktører og helgeworkshops til lokaler der de kan se ledig tid og booke selv. Digilist gjør hvert rom til en egen bookbar ressurs med sanntidskalender, seriebooking for faste klasser og differensiert pris per bruksmønster. [Book en demo](https://info.digilist.no/demo) og se hvordan studio- og klasseromlokalene dine kan fylles av drop-in, faste klasser og helgeworkshops, uten en eneste telefonrunde.

@@ -9,7 +9,7 @@
 //
 // Usage:
 //   node scripts/verify-live.mjs                 # verify homepage + N newest posts
-//   BASE=https://digilist.no node scripts/verify-live.mjs
+//   BASE=https://info.digilist.no node scripts/verify-live.mjs
 //   VERIFY_SAMPLE=all node scripts/verify-live.mjs   # every post (slower)
 //   node scripts/verify-live.mjs --self-test     # offline unit-check of the parsers
 //
@@ -21,7 +21,7 @@ import { fileURLToPath } from "node:url";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const CONTENT_DIR = join(__dirname, "..", "src", "content", "blog");
-const BASE = (process.env.BASE || "https://digilist.no").replace(/\/$/, "");
+const BASE = (process.env.BASE || "https://info.digilist.no").replace(/\/$/, "");
 const GENERIC_TITLE = "Digilist — Én plattform for alt som leies ut";
 const GENERIC_OG = "/og-image.png";
 const SAMPLE = process.env.VERIFY_SAMPLE || "10";
@@ -252,7 +252,7 @@ function selfTest() {
     "seoTitle suffix difference is not a duplicate",
   );
   const klubbhus = judgePost(
-    '<title>Klubbhus til leie: tomme kvelder når bookingen er én telefon</title><meta property="og:image" content="https://digilist.no/og-image.png">',
+    '<title>Klubbhus til leie: tomme kvelder når bookingen er én telefon</title><meta property="og:image" content="https://info.digilist.no/og-image.png">',
     200,
     {
       title: "Klubbhus til leie: når bookingen bor i én telefon, står huset tomt",

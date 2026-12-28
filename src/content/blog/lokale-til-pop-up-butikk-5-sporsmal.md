@@ -30,7 +30,7 @@ Det ærlige svaret på hva det koster å leie et butikklokale, er at det avhenge
 
 Grunnleien dekker sjelden alt. Rengjøring, bemanning, utstyr og depositum kommer ofte i tillegg. Spør hva som er inkludert, hva som koster ekstra, og be om totalprisen skriftlig.
 
-Vil du ha et utgangspunkt før du spør, kan [leiepriskalkulatoren](https://digilist.no/verktoy/leiepriskalkulator) gi et veiledende estimat. Vær klar over at kalkulatoren ikke har egen lokaltype for butikk. Den dekker selskapslokale, grendehus, møterom, konferanselokale, kulturhus og idrettshall, så bruk tallet bare som et grovt sammenligningsgrunnlag, ikke som en pris for et butikklokale.
+Vil du ha et utgangspunkt før du spør, kan [leiepriskalkulatoren](https://info.digilist.no/verktoy/leiepriskalkulator) gi et veiledende estimat. Vær klar over at kalkulatoren ikke har egen lokaltype for butikk. Den dekker selskapslokale, grendehus, møterom, konferanselokale, kulturhus og idrettshall, så bruk tallet bare som et grovt sammenligningsgrunnlag, ikke som en pris for et butikklokale.
 
 Et godt svar fra utleieren er en skriftlig oversikt der grunnleie og hvert tillegg står hver for seg.
 
@@ -38,7 +38,7 @@ Et godt svar fra utleieren er en skriftlig oversikt der grunnleie og hvert tille
 
 En pop-up står og faller på at varene kommer inn i tide. Spør når du kan få tilgang til lokalet før åpning, og om det finnes et varemottak eller en bakdør, eller om alt må bæres inn gjennom butikkinngangen.
 
-Spør også om det er heis eller trinnfri inngang, både for varene og for kundene. Og avklar hvor varer kan lagres utenfor åpningstid, og om det rommet kan låses. Trenger du bord eller stativ til utstillingen, finnes det [festutstyr](https://digilist.no/utstyr/festutstyr) du kan se på.
+Spør også om det er heis eller trinnfri inngang, både for varene og for kundene. Og avklar hvor varer kan lagres utenfor åpningstid, og om det rommet kan låses. Trenger du bord eller stativ til utstillingen, finnes det [festutstyr](https://info.digilist.no/utstyr/festutstyr) du kan se på.
 
 Et godt svar sier konkret når nøkkelen kan hentes, hvilken vei varene går inn, og hvor de står trygt.
 
@@ -64,9 +64,9 @@ Et godt svar sier tydelig hvem som dekker hva.
 
 Den siste dagen er ofte den mest hektiske. Spør hvem som rydder, om rengjøring er med i prisen eller må bestilles, og hvordan depositumet håndteres.
 
-Avtal hvordan nøkkelen leveres tilbake, og gå gjerne en runde sammen med utleieren både når du flytter inn og når du flytter ut. Da har dere samme bilde av hvordan lokalet så ut, og du slipper uenighet om depositumet etterpå. Vil du sammenligne flere lokaler før du bestemmer deg, har vi skrevet om [hvordan du sammenligner lokaler på kapasitet og innhold](https://digilist.no/blogg/leie-lokale-sammenligne-egenskaper-kapasitet-utstyr).
+Avtal hvordan nøkkelen leveres tilbake, og gå gjerne en runde sammen med utleieren både når du flytter inn og når du flytter ut. Da har dere samme bilde av hvordan lokalet så ut, og du slipper uenighet om depositumet etterpå. Vil du sammenligne flere lokaler før du bestemmer deg, har vi skrevet om [hvordan du sammenligner lokaler på kapasitet og innhold](https://info.digilist.no/blogg/leie-lokale-sammenligne-egenskaper-kapasitet-utstyr).
 
-[Få et veiledende prisintervall for lokaler, og bruk det som utgangspunkt når du spør utleieren. Kalkulatoren har ingen egen butikktype.](https://digilist.no/verktoy/leiepriskalkulator)
+[Få et veiledende prisintervall for lokaler, og bruk det som utgangspunkt når du spør utleieren. Kalkulatoren har ingen egen butikktype.](https://info.digilist.no/verktoy/leiepriskalkulator)
 
 ## Ofte stilte spørsmål
 

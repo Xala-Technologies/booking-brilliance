@@ -38,7 +38,7 @@ Hva som gjelder for fyrverkeri, varierer fra sted til sted. Spør utleieren hva 
 
 ## Prisen er for en vanlig lørdag, men datoen er nyttårsaften
 
-Varselflagget er et tilbud som ser ut som en vanlig helgepris, uten at det står noe om høytidstillegg. [Leiepriskalkulatoren](https://digilist.no/verktoy/leiepriskalkulator) peker på at ukedag og sesong påvirker prisen, og lokaler til nyttårsaften er ofte booket tidlig.
+Varselflagget er et tilbud som ser ut som en vanlig helgepris, uten at det står noe om høytidstillegg. [Leiepriskalkulatoren](https://info.digilist.no/verktoy/leiepriskalkulator) peker på at ukedag og sesong påvirker prisen, og lokaler til nyttårsaften er ofte booket tidlig.
 
 Be om en skriftlig totalpris for akkurat denne datoen, med alle tillegg. Et estimat er et estimat, ikke et tilbud, og det er tilbudet du signerer på.
 
@@ -54,15 +54,15 @@ Spør om rengjøring er med i prisen eller må bestilles, og få skriftlig når 
 
 Varselflagget er en avtale som nevner depositum, men ikke når det betales tilbake, eller hva som kan trekkes fra. Etter en fest med mange gjester er det lett å bli uenige om hva som er vanlig slitasje.
 
-Be om at avtalen sier når depositumet kommer tilbake, og hva som kan trekkes fra. Skal dere avbestille, er det et eget tema, og det har vi skrevet om i [Avbestille leid sal: depositum, refusjon og ny dato](https://digilist.no/blogg/leie-sal-avbestilling-refusjon-depositum-privatperson).
+Be om at avtalen sier når depositumet kommer tilbake, og hva som kan trekkes fra. Skal dere avbestille, er det et eget tema, og det har vi skrevet om i [Avbestille leid sal: depositum, refusjon og ny dato](https://info.digilist.no/blogg/leie-sal-avbestilling-refusjon-depositum-privatperson).
 
 ## Antall gjester i avtalen stemmer ikke med lokalets kapasitet
 
 Varselflagget er en avtale der gjestetallet ikke står, eller der det står et tall som ikke passer lokalet. Nyttårsinvitasjoner har en tendens til å vokse i desember.
 
-Sjekk lokalets oppgitte kapasitet, og sammenlign med hvor mange dere faktisk blir, og hvilket oppsett dere vil ha. Trenger dere bord, stoler eller servise utover det lokalet har, kan du se på [festutstyr](https://digilist.no/utstyr/festutstyr). Få det avtalte gjestetallet skriftlig.
+Sjekk lokalets oppgitte kapasitet, og sammenlign med hvor mange dere faktisk blir, og hvilket oppsett dere vil ha. Trenger dere bord, stoler eller servise utover det lokalet har, kan du se på [festutstyr](https://info.digilist.no/utstyr/festutstyr). Få det avtalte gjestetallet skriftlig.
 
-[Sjekk at gjestelisten passer lokalet før du signerer.](https://digilist.no/verktoy/kapasitetskalkulator)
+[Sjekk at gjestelisten passer lokalet før du signerer.](https://info.digilist.no/verktoy/kapasitetskalkulator)
 
 ## Ofte stilte spørsmål
 

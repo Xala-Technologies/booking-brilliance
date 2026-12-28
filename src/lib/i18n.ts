@@ -40,7 +40,7 @@ export const OG_LOCALE: Record<Locale, string> = { nb: "nb_NO", en: "en_US" };
 /** What the language switcher calls each one, in its own language. */
 export const LOCALE_LABEL: Record<Locale, string> = { nb: "Norsk", en: "English" };
 
-export const SITE_ORIGIN = "https://digilist.no";
+export const SITE_ORIGIN = "https://info.digilist.no";
 
 /**
  * Pages that exist in both languages, as `nb path → en path`.

@@ -123,4 +123,4 @@ I bookingsystemets katalog. Der ligger idrettshaller, gymsaler, svømmehaller og
 
 Et lag som booker uke etter uke, taper mest på uoversiktlige systemer: tid som forsvinner i telefonrunder, avslag på grunn av misforståelser, og en fast treningstid som er umulig å planlegge rundt. Digilist samler katalog, sanntidskalender, sesongtildeling, pris og avlysning på ett sted, med sikker innlogging via ID-porten og BankID.
 
-Vil dere se hvordan hele leieprosessen ser ut for et idrettslag, fra søknad til fast plass i kalenderen? [Book en demo](https://digilist.no/demo), så viser vi det på anleggene i deres kommune.
+Vil dere se hvordan hele leieprosessen ser ut for et idrettslag, fra søknad til fast plass i kalenderen? [Book en demo](https://info.digilist.no/demo), så viser vi det på anleggene i deres kommune.

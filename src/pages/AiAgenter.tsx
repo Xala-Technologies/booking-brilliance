@@ -46,10 +46,10 @@ const AiAgenter = () => {
         title={c.metaTitle}
         description={c.metaDescription}
         keywords="AI bookingsystem, AI agenter booking, GDPR bookingplattform, automatisk godkjenning oppføringer, bookingsystem kommune, sesongtildeling idrettshall, compliance utleieplattform, universell utforming booking"
-        canonical={en ? "https://digilist.no/en/ai-agenter" : "https://digilist.no/ai-agenter"}
+        canonical={en ? "https://info.digilist.no/en/ai-agenter" : "https://info.digilist.no/ai-agenter"}
         breadcrumbs={[
-          { name: "Hjem", url: "https://digilist.no/" },
-          { name: "AI-agenter", url: "https://digilist.no/ai-agenter" },
+          { name: "Hjem", url: "https://info.digilist.no/" },
+          { name: "AI-agenter", url: "https://info.digilist.no/ai-agenter" },
         ]}
         faq={faq}
         service

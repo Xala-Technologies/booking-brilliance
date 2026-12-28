@@ -68,4 +68,4 @@ Digilist gir foreningen samme verktøy uansett om det er styret som trenger et f
 
 Vil du se hvordan foreningen din kan samle styremøter, årsmøte og sosiale arrangementer i én bookingoversikt?
 
-**[Book en demo](https://digilist.no/demo)**, vi viser deg hvordan Digilist fungerer for akkurat deres forening.
+**[Book en demo](https://info.digilist.no/demo)**, vi viser deg hvordan Digilist fungerer for akkurat deres forening.

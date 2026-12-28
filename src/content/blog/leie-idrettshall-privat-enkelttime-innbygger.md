@@ -140,4 +140,4 @@ Du er økonomisk ansvarlig for skader som oppstår i din leietid, og du skal ryd
 
 Å leie kommunal idrettshall, gymsal eller svømmehall som privatperson skal være like enkelt som å bestille kinobilletter: finn ledig tid, se prisen, betal og få bekreftelsen på Min side. Med sanntidskalender, ID-porten-innlogging og automatisk refusjon slipper du både ventelister og telefonrunder.
 
-Vil kommunen din tilby innbyggerne denne opplevelsen, og samtidig avlaste saksbehandlerne som i dag håndterer booking manuelt? [Book en demo av Digilist](https://digilist.no/demo) og se hvordan hele anleggsporteføljen kan bookes fra én plattform.
+Vil kommunen din tilby innbyggerne denne opplevelsen, og samtidig avlaste saksbehandlerne som i dag håndterer booking manuelt? [Book en demo av Digilist](https://info.digilist.no/demo) og se hvordan hele anleggsporteføljen kan bookes fra én plattform.

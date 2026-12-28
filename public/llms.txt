@@ -8,7 +8,7 @@ Digilist er en norsk-utviklet bookingplattform for utleiere av fysiske lokaler o
 
 Eier: Xala Technologies AS, Nesbruveien 75, 1394 Nesbru, Norge.
 Plattform: https://app.digilist.no
-Markedsside: https://digilist.no
+Markedsside: https://info.digilist.no
 
 ## Hva plattformen leverer
 
@@ -47,19 +47,19 @@ Digilist er bygget for norske krav til offentlig bookingsystem og er i prosess f
 
 - E-post: kontakt@digilist.no
 - Telefon: +47 96 66 50 01
-- Demo: https://digilist.no/#kontakt
-- Bli kunde: https://digilist.no/book-demo
+- Demo: https://info.digilist.no/#kontakt
+- Bli kunde: https://info.digilist.no/book-demo
 
 ## Lenker
 
-- Markedsside: https://digilist.no
+- Markedsside: https://info.digilist.no
 - Plattform: https://app.digilist.no
-- Booking av lokaler og møterom: https://digilist.no/booking-av-lokaler-og-moterom
-- Bookingsystem for kommuner: https://digilist.no/bookingsystem-kommune
-- FAQ (alle spørsmål med svar): https://digilist.no/faq
-- Blogg: https://digilist.no/blogg
-- Transparens (live kvalitetsrapport: SEO, tilgjengelighet, sikkerhet, oppetid): https://digilist.no/transparens
-- Personvern: https://digilist.no/personvern
-- Salgsvilkår: https://digilist.no/salgsvilkar
-- Cookies: https://digilist.no/cookies
-- Detaljert info for AI (FAQ-korpus): https://digilist.no/llms-full.txt
+- Booking av lokaler og møterom: https://info.digilist.no/booking-av-lokaler-og-moterom
+- Bookingsystem for kommuner: https://info.digilist.no/bookingsystem-kommune
+- FAQ (alle spørsmål med svar): https://info.digilist.no/faq
+- Blogg: https://info.digilist.no/blogg
+- Transparens (live kvalitetsrapport: SEO, tilgjengelighet, sikkerhet, oppetid): https://info.digilist.no/transparens
+- Personvern: https://info.digilist.no/personvern
+- Salgsvilkår: https://info.digilist.no/salgsvilkar
+- Cookies: https://info.digilist.no/cookies
+- Detaljert info for AI (FAQ-korpus): https://info.digilist.no/llms-full.txt

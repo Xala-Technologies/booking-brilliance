@@ -27,7 +27,7 @@ Det meste som går galt på en quizkveld, har lite med spørsmålene å gjøre. 
 
 Quizmasteren leser opp det første spørsmålet. Ved bordet nærmest døren lener alle seg fram, og noen roper «hva sa du?». Spørsmålet leses en gang til, og så en gang til, og rytmen er borte før kvelden har kommet i gang.
 
-Spør utleieren om lydanlegg og mikrofon følger med, og om du kan teste dem før gjestene kommer. Still deg bakerst i rommet når du tester, ikke ved siden av høyttaleren. Spør også om rommet har harde flater som gir ekko, eller tepper og gardiner som demper lyden. Har lokalet ikke lyd, kan du se på å [leie lyd og lys](https://digilist.no/utstyr/lyd-og-lys) separat.
+Spør utleieren om lydanlegg og mikrofon følger med, og om du kan teste dem før gjestene kommer. Still deg bakerst i rommet når du tester, ikke ved siden av høyttaleren. Spør også om rommet har harde flater som gir ekko, eller tepper og gardiner som demper lyden. Har lokalet ikke lyd, kan du se på å [leie lyd og lys](https://info.digilist.no/utstyr/lyd-og-lys) separat.
 
 ## Andre feil: Lagene sitter så tett at svarene høres
 
@@ -35,7 +35,7 @@ Et lag diskuterer et svar halvhøyt. Ved nabobordet blir det plutselig stille, o
 
 Hvert lag bør ha sitt eget bord, med litt avstand til neste. Når du skal finne ut hvor stort lokale det krever, kan kapasitetskalkulatoren nederst i artikkelen hjelpe. Den har ikke noe eget oppsett for quiz, så velg oppsettet med bord og stoler som nærmeste tilnærming, og bruk svaret som et planleggingstall. Det er alltid lokalets oppgitte kapasitet som gjelder.
 
-Tenk også på formen på rommet. I et langt og smalt lokale ser de bakerste bordene verken quizmasteren eller skjermen. Vil du sammenligne flere lokaler, har vi skrevet om [hvordan du sammenligner lokaler på kapasitet og innhold](https://digilist.no/blogg/leie-lokale-sammenligne-egenskaper-kapasitet-utstyr).
+Tenk også på formen på rommet. I et langt og smalt lokale ser de bakerste bordene verken quizmasteren eller skjermen. Vil du sammenligne flere lokaler, har vi skrevet om [hvordan du sammenligner lokaler på kapasitet og innhold](https://info.digilist.no/blogg/leie-lokale-sammenligne-egenskaper-kapasitet-utstyr).
 
 ## Tredje feil: Lyset er dempet, og ingen ser svararkene
 
@@ -47,13 +47,13 @@ Leier du selv ut et lokale, er Digilist et abonnement, ikke en provisjon.
 
 <!-- price-block: shared -->
 
-[Se priser](https://digilist.no/priser)
+[Se priser](https://info.digilist.no/priser)
 
 ## Fjerde feil: Pausen kommer, og kjøkkenet er låst
 
 Halvveis i quizen er det pause. Noen går for å sette på kaffe og finner kjøkkendøren låst. Drikken står lunken i en pose, og køen ved den eneste vasken vokser.
 
-Spør hva som faktisk er med i leien. Kjøkken, servise, rengjøring, bemanning og utstyr kommer ofte i tillegg til grunnleien, og det er bedre å vite det på forhånd enn i pausen. Vil du ha et grovt utgangspunkt for prisen før du spør, gir [leiepriskalkulatoren](https://digilist.no/verktoy/leiepriskalkulator) et estimat, ikke et tilbud.
+Spør hva som faktisk er med i leien. Kjøkken, servise, rengjøring, bemanning og utstyr kommer ofte i tillegg til grunnleien, og det er bedre å vite det på forhånd enn i pausen. Vil du ha et grovt utgangspunkt for prisen før du spør, gir [leiepriskalkulatoren](https://info.digilist.no/verktoy/leiepriskalkulator) et estimat, ikke et tilbud.
 
 Skal dere selge mat eller drikke, spør utleieren hva som er lov i lokalet. Det gjelder særlig alkohol.
 
@@ -63,7 +63,7 @@ Det siste spørsmålet er lest, og poengene telles. Det står likt på toppen, o
 
 Avtal sluttiden skriftlig, og avklar om den gjelder når quizen er ferdig eller når lokalet skal være ryddet. Legg inn god margin til utslagsspørsmål, premieutdeling og rydding. Spør hvem som rydder, om rengjøring er med i prisen, og hvordan nøkkelen leveres tilbake.
 
-[Regn ut omtrent hvor stort lokale dere trenger, med bord og stoler som oppsett.](https://digilist.no/verktoy/kapasitetskalkulator)
+[Regn ut omtrent hvor stort lokale dere trenger, med bord og stoler som oppsett.](https://info.digilist.no/verktoy/kapasitetskalkulator)
 
 ## Ofte stilte spørsmål
 

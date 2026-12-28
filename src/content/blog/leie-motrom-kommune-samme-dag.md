@@ -98,4 +98,4 @@ Renhold, teknisk vedlikehold og oppgraderinger planlegges direkte i systemet. Ro
 
 Vil du se hvordan en bookingportal kan se ut for akkurat din kommunes møterom og kulturhus? Book en demo med Digilist, og vi viser deg hvordan løsningen kan settes opp etter deres behov, inklusive regler for godkjenning, fakturering og vedlikeholdsplanlegging.
 
-[Book demo av Digilist →](https://www.digilist.no/demo)
+[Book demo av Digilist →](https://info.digilist.no/demo)

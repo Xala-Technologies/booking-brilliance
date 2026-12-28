@@ -50,10 +50,10 @@ export default function Billettsystem() {
         title={c.metaTitle}
         description={c.metaDescription}
         keywords={c.keywords}
-        canonical={en ? "https://digilist.no/en/billettsystem" : "https://digilist.no/billettsystem"}
+        canonical={en ? "https://info.digilist.no/en/billettsystem" : "https://info.digilist.no/billettsystem"}
         breadcrumbs={[
-          { name: "Hjem", url: "https://digilist.no/" },
-          { name: "Billettsystem", url: "https://digilist.no/billettsystem" },
+          { name: "Hjem", url: "https://info.digilist.no/" },
+          { name: "Billettsystem", url: "https://info.digilist.no/billettsystem" },
         ]}
         service
         faq={c.faq}

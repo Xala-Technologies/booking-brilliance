@@ -90,4 +90,4 @@ Digilist gir frivillige organisasjoner og lag rollebasert tilgang til booking, s
 
 Vil du se hvordan medlemsspesifikk tilgang fungerer for din organisasjon?
 
-**[Book en demo](https://digilist.no/demo)**, vi viser deg hvordan styret, lagledere og medlemmer får akkurat den tilgangen de trenger, og ikke mer.
+**[Book en demo](https://info.digilist.no/demo)**, vi viser deg hvordan styret, lagledere og medlemmer får akkurat den tilgangen de trenger, og ikke mer.

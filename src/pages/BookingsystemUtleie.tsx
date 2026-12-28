@@ -60,16 +60,16 @@ const BookingsystemUtleie = () => {
         title={c.metaTitle}
         description={c.metaDescription}
         keywords={c.keywords}
-        canonical={en ? "https://digilist.no/en/bookingsystem-utleie" : "https://digilist.no/bookingsystem-utleie"}
-        ogImage="https://digilist.no/og-image.png"
+        canonical={en ? "https://info.digilist.no/en/bookingsystem-utleie" : "https://info.digilist.no/bookingsystem-utleie"}
+        ogImage="https://info.digilist.no/og-image.png"
         faq={c.faq.map((q) => ({
           question: q.question,
           answer: faqAnswerPlain(q.answer),
         }))}
         dateModified={en ? undefined : "2026-10-06"}
         breadcrumbs={[
-          { name: "Hjem", url: "https://digilist.no/" },
-          { name: "Bookingsystem for utleie", url: "https://digilist.no/bookingsystem-utleie" },
+          { name: "Hjem", url: "https://info.digilist.no/" },
+          { name: "Bookingsystem for utleie", url: "https://info.digilist.no/bookingsystem-utleie" },
         ]}
       />
       <ProgressRail />

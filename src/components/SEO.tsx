@@ -61,8 +61,8 @@ const SEO = ({
   title = DEFAULT_TITLE,
   description = DEFAULT_DESCRIPTION,
   keywords = DEFAULT_KEYWORDS,
-  canonical = "https://digilist.no/",
-  ogImage = "https://digilist.no/og-image.png",
+  canonical = "https://info.digilist.no/",
+  ogImage = "https://info.digilist.no/og-image.png",
   ogType = "website",
   faq,
   breadcrumbs,
@@ -129,7 +129,7 @@ const SEO = ({
     // The canonical must be THIS page, not its Norwegian twin.
     //
     // Every route is mirrored under /en and renders the same component, so a
-    // page that hardcodes `canonical="https://digilist.no/priser"` declares
+    // page that hardcodes `canonical="https://info.digilist.no/priser"` declares
     // that same canonical at /en/priser — telling Google the English page IS
     // the Norwegian one. The English site could never be indexed, however well
     // it was translated. Found by a sweep, on every mirrored page at once.
@@ -139,7 +139,7 @@ const SEO = ({
     // components.
     const selfCanonical =
       locale === "en" && !canonical.includes("/en")
-        ? canonical.replace(/^https:\/\/digilist\.no/, "https://digilist.no/en").replace(/\/en\/$/, "/en")
+        ? canonical.replace(/^https:\/\/digilist\.no/, "https://info.digilist.no/en").replace(/\/en\/$/, "/en")
         : canonical;
     linkEl.setAttribute("href", selfCanonical);
     setMeta("og:url", selfCanonical, true);
@@ -237,13 +237,13 @@ const SEO = ({
           name: article.author,
           ...(article.authorRole ? { jobTitle: article.authorRole } : {}),
         },
-        publisher: { "@id": "https://digilist.no/#organization" },
+        publisher: { "@id": "https://info.digilist.no/#organization" },
         mainEntityOfPage: { "@type": "WebPage", "@id": canonical },
         ...(article.image
           ? {
               image: article.image.startsWith("http")
                 ? article.image
-                : `https://digilist.no${article.image}`,
+                : `https://info.digilist.no${article.image}`,
             }
           : {}),
         articleSection: article.articleSection,
@@ -261,7 +261,7 @@ const SEO = ({
         url: canonical,
         name: title,
         description: description,
-        mainEntity: { "@id": "https://digilist.no/#organization" },
+        mainEntity: { "@id": "https://info.digilist.no/#organization" },
         inLanguage: "nb-NO",
       });
     }
@@ -272,7 +272,7 @@ const SEO = ({
         "@context": "https://schema.org",
         "@type": "Service",
         serviceType: "Booking Platform",
-        provider: { "@id": "https://digilist.no/#organization" },
+        provider: { "@id": "https://info.digilist.no/#organization" },
         areaServed: { "@type": "Country", name: "Norway" },
         availableLanguage: ["Norwegian", "English"],
         offers: {

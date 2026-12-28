@@ -20,7 +20,7 @@
 //   node scripts/guard-blog-redirects.mjs --all      # probe every post (slower)
 //   node scripts/guard-blog-redirects.mjs --check     # dry-run: don't delete; exit 1 if any claimed (CI)
 //   node scripts/guard-blog-redirects.mjs --dry-run   # alias of --check
-//   BASE=https://digilist.no node scripts/guard-blog-redirects.mjs
+//   BASE=https://info.digilist.no node scripts/guard-blog-redirects.mjs
 //   node scripts/guard-blog-redirects.mjs --self-test # offline unit-check of the parsers
 //
 // Exit code: 0 = nothing claimed, or claimed posts were quarantined (pipeline may
@@ -33,7 +33,7 @@ import { fileURLToPath } from "node:url";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const CONTENT_DIR = join(__dirname, "..", "src", "content", "blog");
-const BASE = (process.env.BASE || "https://digilist.no").replace(/\/$/, "");
+const BASE = (process.env.BASE || "https://info.digilist.no").replace(/\/$/, "");
 
 // ── pure helpers (side-effect free so --self-test can check them) ─────────────
 
@@ -216,18 +216,18 @@ async function main() {
 function selfTest() {
   const assert = (cond, msg) => { if (!cond) { console.error("self-test FAIL:", msg); process.exit(1); } };
   // slugFromLocation: absolute, relative, trailing slash, off-blogg
-  assert(slugFromLocation("https://digilist.no/blogg/abc/", BASE) === "abc", "abs+slash");
-  assert(slugFromLocation("https://digilist.no/blogg/abc", BASE) === "abc", "abs");
+  assert(slugFromLocation("https://info.digilist.no/blogg/abc/", BASE) === "abc", "abs+slash");
+  assert(slugFromLocation("https://info.digilist.no/blogg/abc", BASE) === "abc", "abs");
   assert(slugFromLocation("/blogg/abc", BASE) === "abc", "relative");
-  assert(slugFromLocation("https://digilist.no/", BASE) === "", "off-blogg → empty");
+  assert(slugFromLocation("https://info.digilist.no/", BASE) === "", "off-blogg → empty");
   assert(slugFromLocation("", BASE) === "", "empty location → empty");
   assert(slugFromLocation("::not a url::", BASE) === "", "garbage → empty");
   // classifyRedirect: the four real incident cases + self + non-3xx
-  assert(classifyRedirect("leie-sal-pris-kommune", 301, "https://digilist.no/blogg/leie-sal-billigst-kommune", BASE) === "claimed", "off-slug 301 → claimed");
-  assert(classifyRedirect("bryllupslokale-kommune-pris", 301, "https://digilist.no/blogg/leie-bryllupslokale", BASE) === "claimed", "off-slug 301 (2) → claimed");
-  assert(classifyRedirect("abc", 301, "https://digilist.no/blogg/abc/", BASE) === "self", "trailing-slash 301 → self");
+  assert(classifyRedirect("leie-sal-pris-kommune", 301, "https://info.digilist.no/blogg/leie-sal-billigst-kommune", BASE) === "claimed", "off-slug 301 → claimed");
+  assert(classifyRedirect("bryllupslokale-kommune-pris", 301, "https://info.digilist.no/blogg/leie-bryllupslokale", BASE) === "claimed", "off-slug 301 (2) → claimed");
+  assert(classifyRedirect("abc", 301, "https://info.digilist.no/blogg/abc/", BASE) === "self", "trailing-slash 301 → self");
   assert(classifyRedirect("abc", 301, "/blogg/abc/", BASE) === "self", "relative same-slug → self");
-  assert(classifyRedirect("gone", 301, "https://digilist.no/", BASE) === "claimed", "redirect to homepage → claimed");
+  assert(classifyRedirect("gone", 301, "https://info.digilist.no/", BASE) === "claimed", "redirect to homepage → claimed");
   assert(classifyRedirect("gone", 302, null, BASE) === "claimed", "3xx no Location → claimed");
   assert(classifyRedirect("leie-sal-billigst-kommune", 200, null, BASE) === "free", "200 → free");
   assert(classifyRedirect("missing", 404, null, BASE) === "free", "404 → free (not a redirect)");

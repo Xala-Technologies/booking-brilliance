@@ -34,10 +34,10 @@ export default function Teknologi() {
         title={t(locale, "tech.title")}
         description={t(locale, "tech.description")}
         keywords="digilist teknologi, bookingsystem arkitektur, convex, postgresql, iso 27001, gdpr, wcag, id-porten, ehf peppol, datalagring norge, sikkerhet bookingsystem"
-        canonical={en ? "https://digilist.no/en/teknologi" : "https://digilist.no/teknologi"}
+        canonical={en ? "https://info.digilist.no/en/teknologi" : "https://info.digilist.no/teknologi"}
         breadcrumbs={[
-          { name: "Hjem", url: "https://digilist.no/" },
-          { name: "Teknologi", url: "https://digilist.no/teknologi" },
+          { name: "Hjem", url: "https://info.digilist.no/" },
+          { name: "Teknologi", url: "https://info.digilist.no/teknologi" },
         ]}
         service
         faq={faq.map((e) => ({ question: e.q, answer: e.a }))}

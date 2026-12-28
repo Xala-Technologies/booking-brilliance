@@ -52,7 +52,7 @@ const COPY = {
     title: "Blogg · Digilist | Innsikt om booking, sesongleie og samsvar",
     description:
       "Artikler fra Digilists arbeid med norske kommuner og utleiere: bookingflyt, saksbehandling, sesongleie, sikker innlogging, fakturering, SSA-L 2026, GDPR og ISO 27001.",
-    canonical: "https://digilist.no/blogg",
+    canonical: "https://info.digilist.no/blogg",
     crumbHome: "Hjem",
     crumbBlog: "Blogg",
   },
@@ -77,7 +77,7 @@ const COPY = {
     description:
       "Articles from the work of making venues bookable: real-time availability, self-service booking, payments, and what a booking system should cost.",
     // Derived from BLOG_BASE so it cannot drift from the route again.
-    canonical: `https://digilist.no${BLOG_BASE.en}`,
+    canonical: `https://info.digilist.no${BLOG_BASE.en}`,
     crumbHome: "Home",
     crumbBlog: "Blog",
   },
@@ -155,8 +155,8 @@ const Blog = () => {
         description={t.description}
         canonical={t.canonical}
         breadcrumbs={[
-          { name: "Hjem", url: "https://digilist.no/" },
-          { name: "Blogg", url: "https://digilist.no/blogg" },
+          { name: "Hjem", url: "https://info.digilist.no/" },
+          { name: "Blogg", url: "https://info.digilist.no/blogg" },
         ]}
       />
       <ProgressRail />

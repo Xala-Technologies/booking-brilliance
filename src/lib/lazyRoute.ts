@@ -11,7 +11,7 @@ import { lazy, type ComponentType, type LazyExoticComponent } from "react";
  *
  *   GET /assets/Blog-BuR9BW3m.js        404
  *   TypeError: Failed to fetch dynamically imported module:
- *              https://digilist.no/assets/Blog-BuR9BW3m.js
+ *              https://info.digilist.no/assets/Blog-BuR9BW3m.js
  *
  * Every route in App.tsx except the homepage is lazy, and the route-level
  * Suspense had no error boundary above it — so this rejection reached the

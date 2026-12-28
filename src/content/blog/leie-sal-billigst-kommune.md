@@ -114,4 +114,4 @@ Rengjøringsgebyr og for sen avbestilling. Les vilkårene før du bekrefter.
 
 ## Vil du gjøre lokalene enkle å finne og leie?
 
-Er du i kommunen og vil at innbyggere, lag og foreninger skal se ledig kapasitet, riktig pris og vilkår i én oversikt, viser vi deg gjerne hvordan Digilist løser det. [Book en demo](https://digilist.no/demo) og se hvordan innbyggerne finner og booker rett sal, uten skjulte gebyrer eller avslag i siste liten.
+Er du i kommunen og vil at innbyggere, lag og foreninger skal se ledig kapasitet, riktig pris og vilkår i én oversikt, viser vi deg gjerne hvordan Digilist løser det. [Book en demo](https://info.digilist.no/demo) og se hvordan innbyggerne finner og booker rett sal, uten skjulte gebyrer eller avslag i siste liten.

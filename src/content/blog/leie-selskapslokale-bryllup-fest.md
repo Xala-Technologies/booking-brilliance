@@ -128,4 +128,4 @@ Kilder og grunnlag:
 
 ## Prøv Digilist
 
-Skal du leie et selskapslokale til bryllup eller fest, eller leier du ut et lokale selv? [Prøv Digilist](https://digilist.no) og se ledige datoer og book direkte, på ett sted.
+Skal du leie et selskapslokale til bryllup eller fest, eller leier du ut et lokale selv? [Prøv Digilist](https://info.digilist.no) og se ledige datoer og book direkte, på ett sted.

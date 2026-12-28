@@ -51,7 +51,7 @@ describe("blog twin consolidation: losers are gone, winners remain", () => {
 });
 
 describe("blog twin consolidation: nginx 301s are a single hop each", () => {
-  /** The `return 301 https://digilist.no<path>;` inside an exact-match `location = <path> { ... }` block. */
+  /** The `return 301 https://info.digilist.no<path>;` inside an exact-match `location = <path> { ... }` block. */
   function nginxTarget(path: string): string | null {
     const re = new RegExp(
       `location\\s*=\\s*${path.replace(/[.*+?^${}()|[\\]\\\\]/g, "\\$&")}\\s*\\{\\s*return\\s+301\\s+https://digilist\\.no(/[^;\\s]*)\\s*;`,
@@ -312,7 +312,7 @@ describe.skipIf(!existsSync(DIST))("blog twin consolidation: built dist/ output"
       const path = join(DIST, "blogg", loser, "index.html");
       expect(existsSync(path), `dist/blogg/${loser}/index.html is missing`).toBe(true);
       const html = readFileSync(path, "utf-8");
-      expect(html).toContain(`https://digilist.no/blogg/${winner}`);
+      expect(html).toContain(`https://info.digilist.no/blogg/${winner}`);
       expect(html).toMatch(/noindex/i);
       // Single hop: the stub must not point at another loser.
       for (const { loser: otherLoser } of REDIRECTS) {

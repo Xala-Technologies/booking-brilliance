@@ -69,4 +69,4 @@ I Digilist står disse vilkårene synlig i bookingen, og du signerer med BankID 
 
 ## Klare vilkår gjør leien trygg
 
-En god leiekontrakt fjerner overraskelsene: du ser hva som er inkludert, hva depositumet dekker og hva det koster å avbestille, før du signerer. Vil kommunen din vise innbyggerne vilkårene like tydelig som prisen? [Book en demo](https://digilist.no/demo) og se hvordan Digilist samler booking, betaling og digital signering på ett sted.
+En god leiekontrakt fjerner overraskelsene: du ser hva som er inkludert, hva depositumet dekker og hva det koster å avbestille, før du signerer. Vil kommunen din vise innbyggerne vilkårene like tydelig som prisen? [Book en demo](https://info.digilist.no/demo) og se hvordan Digilist samler booking, betaling og digital signering på ett sted.

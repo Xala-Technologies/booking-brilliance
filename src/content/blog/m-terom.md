@@ -125,4 +125,4 @@ Under Min side ligger kommende bookinger, historikk, kvitteringer og meldinger s
 
 ## Slik ser det ut i din kommune
 
-Innbyggere og foreninger sparer tid når alle kommunens møterom finnes ett sted, med sanntidskalender, selvbetjent booking og full oversikt på Min side. Vil du se hvordan søk, filtrering og betaling fungerer på tvers av alle byggene i nettopp din kommune? [Book en demo](https://digilist.no/demo), så viser vi flyten fra søk til bekreftet booking på under ti minutter.
+Innbyggere og foreninger sparer tid når alle kommunens møterom finnes ett sted, med sanntidskalender, selvbetjent booking og full oversikt på Min side. Vil du se hvordan søk, filtrering og betaling fungerer på tvers av alle byggene i nettopp din kommune? [Book en demo](https://info.digilist.no/demo), så viser vi flyten fra søk til bekreftet booking på under ti minutter.

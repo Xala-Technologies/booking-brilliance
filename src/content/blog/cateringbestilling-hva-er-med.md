@@ -35,7 +35,7 @@ Menyen er stedet å starte, enten det er koldtbord, tapas, grill, middag eller k
 
 Sjekk også om allergener og spesialkost er merket på menyen. Da ser du med en gang om en rett passer gjestene, og slipper et spørsmål som ellers ville kommet senere.
 
-Legg merke til hva menyen ikke sier. Den sier gjerne hva maten koster per gjest. Den sier ikke hvordan maten kommer på bordet. Det hører til de neste lagene. Trenger du mer enn mat, kan du se [andre tjenester til arrangementet](https://digilist.no/tjenester) samlet.
+Legg merke til hva menyen ikke sier. Den sier gjerne hva maten koster per gjest. Den sier ikke hvordan maten kommer på bordet. Det hører til de neste lagene. Trenger du mer enn mat, kan du se [andre tjenester til arrangementet](https://info.digilist.no/tjenester) samlet.
 
 ## Antall kuverter skrives i bestillingen, men spør om et minimum
 
@@ -63,7 +63,7 @@ Samle beskjedene fra gjestene før du bestiller. Da skriver du dem inn én gang,
 
 Maten skal fram til der dere er. Du velger mellom levering, henting eller full servering med oppdekking, der leverandøren tilbyr det. Ikke alle tilbyr alle tre, så se hva den aktuelle leverandøren har.
 
-Valget henger sammen med tilvalgene. Velger du henting, er det du som frakter og setter fram maten. Velger du full servering, gjør leverandøren mer av jobben. Skal du ordne bordene selv, kan du leie [servise og bord hvis du dekker på selv](https://digilist.no/utstyr/festutstyr).
+Valget henger sammen med tilvalgene. Velger du henting, er det du som frakter og setter fram maten. Velger du full servering, gjør leverandøren mer av jobben. Skal du ordne bordene selv, kan du leie [servise og bord hvis du dekker på selv](https://info.digilist.no/utstyr/festutstyr).
 
 ## Avbestillingsreglene er leverandørens, så be om dem
 
@@ -79,7 +79,7 @@ Så tilbake til spørsmålet. Hva er med i en cateringbestilling? Menyen med pri
 
 Samle alle lagene i én og samme bestilling. Spør om datoen er ledig, og vent på skriftlig bekreftelse fra leverandøren før du regner bestillingen som avklart.
 
-[Les mer om å bestille catering på Digilist](https://digilist.no/tjenester/catering).
+[Les mer om å bestille catering på Digilist](https://info.digilist.no/tjenester/catering).
 
 ## Ofte stilte spørsmål
 

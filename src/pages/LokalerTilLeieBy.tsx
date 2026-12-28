@@ -27,7 +27,7 @@ const LokalerTilLeieBy = () => {
   if (!data) return <NotFound />;
 
   const faq = data.faq.map((f) => ({ question: f.question, answer: f.answer }));
-  const url = `https://digilist.no/lokaler-til-leie/${data.slug}`;
+  const url = `https://info.digilist.no/lokaler-til-leie/${data.slug}`;
 
   return (
     <div className="min-h-screen bg-background overflow-x-hidden">
@@ -39,12 +39,12 @@ const LokalerTilLeieBy = () => {
         }
         keywords={`lokaler til leie ${data.name.toLowerCase()}, leie lokale ${data.name.toLowerCase()}, lokale til leie ${data.name.toLowerCase()}, selskapslokale ${data.name.toLowerCase()}, møterom ${data.name.toLowerCase()}`}
         canonical={url}
-        ogImage="https://digilist.no/og-image.png"
+        ogImage="https://info.digilist.no/og-image.png"
         ogType="article"
         faq={faq}
         breadcrumbs={[
-          { name: "Hjem", url: "https://digilist.no/" },
-          { name: "Lokaler til leie", url: "https://digilist.no/lokaler-til-leie" },
+          { name: "Hjem", url: "https://info.digilist.no/" },
+          { name: "Lokaler til leie", url: "https://info.digilist.no/lokaler-til-leie" },
           { name: `Lokaler til leie i ${data.name}`, url },
         ]}
         article={{

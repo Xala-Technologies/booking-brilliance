@@ -40,12 +40,12 @@ export default function KapasitetsKalkulator() {
         title={t(locale, "cap.title")}
         description={t(locale, "cap.description")}
         keywords={t(locale, "cap.keywords")}
-        canonical={en ? "https://digilist.no/en/verktoy/kapasitetskalkulator" : "https://digilist.no/verktoy/kapasitetskalkulator"}
+        canonical={en ? "https://info.digilist.no/en/verktoy/kapasitetskalkulator" : "https://info.digilist.no/verktoy/kapasitetskalkulator"}
         faq={FAQ}
         breadcrumbs={[
-          { name: "Hjem", url: "https://digilist.no/" },
-          { name: "Verktøy", url: "https://digilist.no/verktoy" },
-          { name: "Kapasitetskalkulator", url: "https://digilist.no/verktoy/kapasitetskalkulator" },
+          { name: "Hjem", url: "https://info.digilist.no/" },
+          { name: "Verktøy", url: "https://info.digilist.no/verktoy" },
+          { name: "Kapasitetskalkulator", url: "https://info.digilist.no/verktoy/kapasitetskalkulator" },
         ]}
       />
       <Navbar />

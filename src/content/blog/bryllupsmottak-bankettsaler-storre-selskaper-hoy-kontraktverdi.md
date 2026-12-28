@@ -45,4 +45,4 @@ I Digilists veiviser for nye utleieobjekter setter dere opp bankettsalen med ree
 
 ## Book en demo og se bankettsalen bookbar i sanntid
 
-Et bryllupsmottak eller en bankettsal er en av de få ressursene der én booking kan utgjøre en betydelig del av årsomsetningen for lokalet. Digilist lar dere sette opp kapasitet, minimumsgjestetall og pakkepriser slik at segmentet blir like enkelt å booke som det er lønnsomt. [Book en demo](https://digilist.no/demo) og se hvordan bankettsalen deres kan bli synlig for brudepar og bedrifter som allerede vet nøyaktig hvor mange gjester de skal ha plass til.
+Et bryllupsmottak eller en bankettsal er en av de få ressursene der én booking kan utgjøre en betydelig del av årsomsetningen for lokalet. Digilist lar dere sette opp kapasitet, minimumsgjestetall og pakkepriser slik at segmentet blir like enkelt å booke som det er lønnsomt. [Book en demo](https://info.digilist.no/demo) og se hvordan bankettsalen deres kan bli synlig for brudepar og bedrifter som allerede vet nøyaktig hvor mange gjester de skal ha plass til.

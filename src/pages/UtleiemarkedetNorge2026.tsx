@@ -146,11 +146,11 @@ export default function UtleiemarkedetNorge2026() {
         title="Utleiemarkedet i Norge 2026 – data og priser | Digilist"
         description="Datastudie om utleiemarkedet for lokaler i Norge 2026: søkeetterspørsel, veiledende priser, sesong og bookingatferd. Frie tall og grafer for presse og bransje."
         keywords="utleiemarkedet norge, lokaler til leie statistikk, leiepriser lokale, utleie marked 2026, bookingsystem marked, selskapslokale marked, datastudie utleie"
-        canonical="https://digilist.no/rapport/utleiemarkedet-norge-2026"
+        canonical="https://info.digilist.no/rapport/utleiemarkedet-norge-2026"
         ogType="article"
         breadcrumbs={[
-          { name: "Hjem", url: "https://digilist.no/" },
-          { name: "Rapport", url: "https://digilist.no/rapport/utleiemarkedet-norge-2026" },
+          { name: "Hjem", url: "https://info.digilist.no/" },
+          { name: "Rapport", url: "https://info.digilist.no/rapport/utleiemarkedet-norge-2026" },
         ]}
         faq={FAQ}
         article={{

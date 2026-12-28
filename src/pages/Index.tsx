@@ -70,7 +70,7 @@ const Index = () => {
         description={t(locale, "home.description")}
         faq={HOMEPAGE_FAQ.map((e) => ({ question: e.q, answer: e.a }))}
         breadcrumbs={[
-          { name: "Hjem", url: "https://digilist.no/" },
+          { name: "Hjem", url: "https://info.digilist.no/" },
         ]}
         aboutPage
         service
